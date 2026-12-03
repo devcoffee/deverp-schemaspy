@@ -29,6 +29,7 @@ a_depreciation_method
 a_depreciation_table_header
 c_dunning
 c_greeting
+cof_deliveryoccurrence
 cof_nbs
 lbr_fiscalgroup_product
 a_asset_class
@@ -92,7 +93,6 @@ cof_c_marketsegment
 cof_cest
 cof_configrateio
 cof_contractcategory
-cof_deliveryoccurrence
 cof_equipleitura
 cof_motivoparalisacao
 cof_nfsecancelamento
@@ -550,6 +550,7 @@ c_commissionamt
 c_invoicebatch
 cof_c_adjustment_code
 cof_comunicado
+cof_montagemvolume
 cof_pneu_montagem
 m_demandline
 m_distributionlistline
@@ -826,6 +827,7 @@ cof_contractparticipantes
 cof_correcaoestoquek280
 cof_elementvaluereference
 cof_fci_prod
+cof_huparametroexcecao
 cof_infofechamentoblocoh
 cof_labelwindow
 cof_m_shipregion_city
@@ -1131,6 +1133,7 @@ cof_formacaopreco
 cof_historicoconsultas
 cof_imagenslinhaov
 cof_invoicededucaomateriais
+cof_listaetiquetahu
 cof_mdfe_documentofiscal
 cof_produtolocalizadorconfig
 cof_projecaoestoquefiscal
@@ -1178,6 +1181,7 @@ ad_statuslineusedin
 c_taxdefinition
 cof_controleabastecimento
 cof_dda
+cof_montagemvolumelinha
 lbr_taxline
 m_transactionallocation
 t_transaction

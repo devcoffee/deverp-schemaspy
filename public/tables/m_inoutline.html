@@ -158,6 +158,11 @@
                                                 <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
                                             </tr>
                                             <tr>
+                                                <td title="cof_montagemvolumelinha.m_inoutline_id references m_inoutline.m_inoutline_id via minoutline_cofmontagemvolumelinha"><a href='cof_montagemvolumelinha.html'>cof_montagemvolumelinha</a><span class='relatedKey'>.m_inoutline_id</span></td>
+                                                <td class="constraint detail">minoutline_cofmontagemvolumelinha</td>
+                                                <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
+                                            </tr>
+                                            <tr>
                                                 <td title="lbr_docfiscal_line.m_inoutline_id references m_inoutline.m_inoutline_id via minoutline_lbrdocfiscalline"><a href='lbr_docfiscal_line.html'>lbr_docfiscal_line</a><span class='relatedKey'>.m_inoutline_id</span></td>
                                                 <td class="constraint detail">minoutline_lbrdocfiscalline</td>
                                                 <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
@@ -1338,16 +1343,16 @@
                                 </thead>
                                 <tbody>
                                 <tr>
-                                    <td>m_inoutline_isinvoiced_check</td>
-                                    <td>((isinvoiced &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
+                                    <td>m_inoutline_isautoproduce_check</td>
+                                    <td>((isautoproduce &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
                                 <tr>
                                     <td>m_inoutline_isactive_check</td>
                                     <td>((isactive &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
                                 <tr>
-                                    <td>m_inoutline_isautoproduce_check</td>
-                                    <td>((isautoproduce &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
+                                    <td>m_inoutline_isinvoiced_check</td>
+                                    <td>((isinvoiced &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
                                 </tbody>
                             </table>

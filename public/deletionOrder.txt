@@ -104,6 +104,7 @@ ad_userdef_field
 t_transaction
 m_transactionallocation
 lbr_taxline
+cof_montagemvolumelinha
 cof_dda
 cof_controleabastecimento
 c_taxdefinition
@@ -151,6 +152,7 @@ cof_testequalidade
 cof_projecaoestoquefiscal
 cof_produtolocalizadorconfig
 cof_mdfe_documentofiscal
+cof_listaetiquetahu
 cof_invoicededucaomateriais
 cof_imagenslinhaov
 cof_historicoconsultas
@@ -456,6 +458,7 @@ cof_member
 cof_m_shipregion_city
 cof_labelwindow
 cof_infofechamentoblocoh
+cof_huparametroexcecao
 cof_fci_prod
 cof_elementvaluereference
 cof_correcaoestoquek280
@@ -732,6 +735,7 @@ m_distributionrunline
 m_distributionlistline
 m_demandline
 cof_pneu_montagem
+cof_montagemvolume
 cof_comunicado
 cof_c_adjustment_code
 c_invoicebatch
@@ -1189,7 +1193,6 @@ cof_orcamentogrupo
 cof_nfsecancelamento
 cof_motivoparalisacao
 cof_equipleitura
-cof_deliveryoccurrence
 cof_contractcategory
 cof_configrateio
 cof_cest
@@ -1253,6 +1256,7 @@ a_asset_type
 a_asset_class
 lbr_fiscalgroup_product
 cof_nbs
+cof_deliveryoccurrence
 c_greeting
 c_dunning
 a_depreciation_table_header

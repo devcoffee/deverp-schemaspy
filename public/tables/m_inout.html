@@ -123,6 +123,11 @@
                                                 <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
                                             </tr>
                                             <tr>
+                                                <td title="cof_montagemvolumelinha.m_inout_id references m_inout.m_inout_id via minout_cofmontagemvolumelinha"><a href='cof_montagemvolumelinha.html'>cof_montagemvolumelinha</a><span class='relatedKey'>.m_inout_id</span></td>
+                                                <td class="constraint detail">minout_cofmontagemvolumelinha</td>
+                                                <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
+                                            </tr>
+                                            <tr>
                                                 <td title="cof_packinglist_line.m_inout_id references m_inout.m_inout_id via minout_cofpackinglistline"><a href='cof_packinglist_line.html'>cof_packinglist_line</a><span class='relatedKey'>.m_inout_id</span></td>
                                                 <td class="constraint detail">minout_cofpackinglistline</td>
                                                 <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
@@ -2069,8 +2074,24 @@
                                 </thead>
                                 <tbody>
                                 <tr>
-                                    <td>m_inout_cof_isgeradoporpontoderemessa_check</td>
-                                    <td>((cof_isgeradoporpontoderemessa &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
+                                    <td>m_inout_cof_emtratamento_check</td>
+                                    <td>((cof_emtratamento &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
+                                </tr>
+                                <tr>
+                                    <td>m_inout_isactive_check</td>
+                                    <td>((isactive &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
+                                </tr>
+                                <tr>
+                                    <td>m_inout_isprinted_check</td>
+                                    <td>((isprinted &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
+                                </tr>
+                                <tr>
+                                    <td>m_inout_processed_check</td>
+                                    <td>((processed &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
+                                </tr>
+                                <tr>
+                                    <td>m_inout_isalternatereturnaddress_check</td>
+                                    <td>((isalternatereturnaddress &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
                                 <tr>
                                     <td>m_inout_createfrom_check</td>
@@ -2081,16 +2102,12 @@
                                     <td>((isdropship &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
                                 <tr>
-                                    <td>m_inout_processed_check</td>
-                                    <td>((processed &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
+                                    <td>m_inout_issotrx_check</td>
+                                    <td>((issotrx &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
                                 <tr>
-                                    <td>m_inout_cof_emtratamento_check</td>
-                                    <td>((cof_emtratamento &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
-                                </tr>
-                                <tr>
-                                    <td>m_inout_isalternatereturnaddress_check</td>
-                                    <td>((isalternatereturnaddress &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
+                                    <td>m_inout_cof_isgeradoporpontoderemessa_check</td>
+                                    <td>((cof_isgeradoporpontoderemessa &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
                                 <tr>
                                     <td>m_inout_cof_isindustrialization_check</td>
@@ -2099,18 +2116,6 @@
                                 <tr>
                                     <td>m_inout_generateto_check</td>
                                     <td>((generateto &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
-                                </tr>
-                                <tr>
-                                    <td>m_inout_isactive_check</td>
-                                    <td>((isactive &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
-                                </tr>
-                                <tr>
-                                    <td>m_inout_issotrx_check</td>
-                                    <td>((issotrx &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
-                                </tr>
-                                <tr>
-                                    <td>m_inout_isprinted_check</td>
-                                    <td>((isprinted &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
                                 </tbody>
                             </table>
