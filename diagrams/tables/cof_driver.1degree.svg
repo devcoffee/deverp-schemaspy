@@ -184,7 +184,7 @@
 <polygon fill="#ffffff" stroke="transparent" points="88,-38 88,-54 177,-54 177,-38 88,-38"/>
 <text text-anchor="start" x="116" y="-43.2" font-family="Helvetica,sans-Serif" font-size="11.00">4 rows</text>
 <polygon fill="#ffffff" stroke="transparent" points="177,-38 177,-54 261,-54 261,-38 177,-38"/>
-<text text-anchor="start" x="231" y="-43.2" font-family="Helvetica,sans-Serif" font-size="11.00">196 &gt;</text>
+<text text-anchor="start" x="231" y="-43.2" font-family="Helvetica,sans-Serif" font-size="11.00">200 &gt;</text>
 <polygon fill="black" stroke="black" points="88,-38 88,-54 88,-54 88,-38 88,-38"/>
 <polygon fill="black" stroke="black" points="177,-38 177,-54 177,-54 177,-38 177,-38"/>
 </a>
@@ -527,7 +527,7 @@
 <g id="node7" class="node">
 <title>cof_packinglist</title>
 <g id="a_node7"><a xlink:href="../../tables/cof_packinglist.html" xlink:title="cof_packinglist" target="_top">
-<polygon fill="#ffffff" stroke="transparent" points="923,-510 923,-854 1174,-854 1174,-510 923,-510"/>
+<polygon fill="#ffffff" stroke="transparent" points="923,-488 923,-854 1174,-854 1174,-488 923,-488"/>
 <polygon fill="#f5f5f5" stroke="transparent" points="923.5,-832 923.5,-854 1174.5,-854 1174.5,-832 923.5,-832"/>
 <polygon fill="none" stroke="black" points="923.5,-832 923.5,-854 1174.5,-854 1174.5,-832 923.5,-832"/>
 <text text-anchor="start" x="928.5" y="-841.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">cof_packinglist</text>
@@ -571,18 +571,21 @@
 <polygon fill="none" stroke="black" points="923.5,-546 923.5,-568 1174.5,-568 1174.5,-546 923.5,-546"/>
 <image xlink:href="../../images/foreignKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="928.5" y="-563"/>
 <text text-anchor="start" x="943.5" y="-554.2" font-family="Helvetica,sans-Serif" font-size="11.00">cte_cte_id</text>
-<polygon fill="none" stroke="black" points="923.5,-528 923.5,-546 1174.5,-546 1174.5,-528 923.5,-528"/>
-<text text-anchor="start" x="926.5" y="-534.2" font-family="Helvetica,sans-Serif" font-size="11.00">...</text>
-<polygon fill="#ffffff" stroke="transparent" points="923.5,-510 923.5,-528 1174.5,-528 1174.5,-510 923.5,-510"/>
-<polygon fill="none" stroke="black" points="923.5,-510 923.5,-528 1174.5,-528 1174.5,-510 923.5,-510"/>
-<polygon fill="#ffffff" stroke="transparent" points="924.5,-511 924.5,-527 1014.5,-527 1014.5,-511 924.5,-511"/>
-<text text-anchor="start" x="926.5" y="-516.2" font-family="Helvetica,sans-Serif" font-size="11.00">&lt; 11</text>
-<polygon fill="#ffffff" stroke="transparent" points="1014.5,-511 1014.5,-527 1089.5,-527 1089.5,-511 1014.5,-511"/>
-<text text-anchor="start" x="1048.5" y="-516.2" font-family="Helvetica,sans-Serif" font-size="11.00"> &#160;</text>
-<polygon fill="#ffffff" stroke="transparent" points="1089.5,-511 1089.5,-527 1173.5,-527 1173.5,-511 1089.5,-511"/>
-<text text-anchor="start" x="1155.5" y="-516.2" font-family="Helvetica,sans-Serif" font-size="11.00">5 &gt;</text>
-<polygon fill="black" stroke="black" points="1014.5,-511 1014.5,-527 1014.5,-527 1014.5,-511 1014.5,-511"/>
-<polygon fill="black" stroke="black" points="1089.5,-511 1089.5,-527 1089.5,-527 1089.5,-511 1089.5,-511"/>
+<polygon fill="none" stroke="black" points="923.5,-524 923.5,-546 1174.5,-546 1174.5,-524 923.5,-524"/>
+<image xlink:href="../../images/foreignKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="928.5" y="-541"/>
+<text text-anchor="start" x="943.5" y="-532.2" font-family="Helvetica,sans-Serif" font-size="11.00">cof_usuarioembarque_id</text>
+<polygon fill="none" stroke="black" points="923.5,-506 923.5,-524 1174.5,-524 1174.5,-506 923.5,-506"/>
+<text text-anchor="start" x="926.5" y="-512.2" font-family="Helvetica,sans-Serif" font-size="11.00">...</text>
+<polygon fill="#ffffff" stroke="transparent" points="923.5,-488 923.5,-506 1174.5,-506 1174.5,-488 923.5,-488"/>
+<polygon fill="none" stroke="black" points="923.5,-488 923.5,-506 1174.5,-506 1174.5,-488 923.5,-488"/>
+<polygon fill="#ffffff" stroke="transparent" points="924.5,-489 924.5,-505 1014.5,-505 1014.5,-489 924.5,-489"/>
+<text text-anchor="start" x="926.5" y="-494.2" font-family="Helvetica,sans-Serif" font-size="11.00">&lt; 12</text>
+<polygon fill="#ffffff" stroke="transparent" points="1014.5,-489 1014.5,-505 1089.5,-505 1089.5,-489 1014.5,-489"/>
+<text text-anchor="start" x="1048.5" y="-494.2" font-family="Helvetica,sans-Serif" font-size="11.00"> &#160;</text>
+<polygon fill="#ffffff" stroke="transparent" points="1089.5,-489 1089.5,-505 1173.5,-505 1173.5,-489 1089.5,-489"/>
+<text text-anchor="start" x="1155.5" y="-494.2" font-family="Helvetica,sans-Serif" font-size="11.00">7 &gt;</text>
+<polygon fill="black" stroke="black" points="1014.5,-489 1014.5,-505 1014.5,-505 1014.5,-489 1014.5,-489"/>
+<polygon fill="black" stroke="black" points="1089.5,-489 1089.5,-505 1089.5,-505 1089.5,-489 1089.5,-489"/>
 </a>
 </g>
 </g>
@@ -596,9 +599,9 @@
 <!-- cof_packinglist&#45;&gt;cof_driver -->
 <g id="edge9" class="edge">
 <title>cof_packinglist:w&#45;&gt;cof_driver:e</title>
-<path fill="none" stroke="black" d="M907.81,-776.76C771.65,-772.34 698.2,-709.29 596,-806 548.7,-850.76 619.12,-1096 554,-1096"/>
-<polygon fill="black" stroke="black" points="914.5,-776.87 922.44,-780.6 918.5,-776.93 922.5,-777 922.5,-777 922.5,-777 918.5,-776.93 922.56,-773.4 914.5,-776.87 914.5,-776.87"/>
-<ellipse fill="none" stroke="black" cx="911.3" cy="-776.82" rx="3.2" ry="3.2"/>
+<path fill="none" stroke="black" d="M907.84,-776.73C772,-771.83 699.1,-701.68 596,-797 546.73,-842.55 621.1,-1096 554,-1096"/>
+<polygon fill="black" stroke="black" points="914.5,-776.86 922.43,-780.6 918.5,-776.93 922.5,-777 922.5,-777 922.5,-777 918.5,-776.93 922.57,-773.4 914.5,-776.86 914.5,-776.86"/>
+<ellipse fill="none" stroke="black" cx="911.3" cy="-776.8" rx="3.2" ry="3.2"/>
 </g>
 <!-- cof_packinglist&#45;&gt;cof_equipments -->
 <g id="edge10" class="edge">

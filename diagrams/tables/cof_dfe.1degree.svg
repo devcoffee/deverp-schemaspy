@@ -14,7 +14,7 @@
 <g id="node1" class="node">
 <title>cof_packinglist_line</title>
 <g id="a_node1"><a xlink:href="../../tables/cof_packinglist_line.html" xlink:title="cof_packinglist_line" target="_top">
-<polygon fill="#ffffff" stroke="transparent" points="690,-830 690,-1284 917,-1284 917,-830 690,-830"/>
+<polygon fill="#ffffff" stroke="transparent" points="690,-808 690,-1284 917,-1284 917,-808 690,-808"/>
 <polygon fill="#f5f5f5" stroke="transparent" points="690.5,-1262 690.5,-1284 917.5,-1284 917.5,-1262 690.5,-1262"/>
 <polygon fill="none" stroke="black" points="690.5,-1262 690.5,-1284 917.5,-1284 917.5,-1262 690.5,-1262"/>
 <text text-anchor="start" x="695.5" y="-1271.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">cof_packinglist_line</text>
@@ -74,18 +74,21 @@
 <polygon fill="none" stroke="black" points="690.5,-866 690.5,-888 917.5,-888 917.5,-866 690.5,-866"/>
 <image xlink:href="../../images/foreignKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="695.5" y="-883"/>
 <text text-anchor="start" x="710.5" y="-874.2" font-family="Helvetica,sans-Serif" font-size="11.00">m_movement_id</text>
-<polygon fill="none" stroke="black" points="690.5,-848 690.5,-866 917.5,-866 917.5,-848 690.5,-848"/>
-<text text-anchor="start" x="693.5" y="-854.2" font-family="Helvetica,sans-Serif" font-size="11.00">...</text>
-<polygon fill="#ffffff" stroke="transparent" points="690.5,-830 690.5,-848 917.5,-848 917.5,-830 690.5,-830"/>
-<polygon fill="none" stroke="black" points="690.5,-830 690.5,-848 917.5,-848 917.5,-830 690.5,-830"/>
-<polygon fill="#ffffff" stroke="transparent" points="691.5,-831 691.5,-847 773.5,-847 773.5,-831 691.5,-831"/>
-<text text-anchor="start" x="693.5" y="-836.2" font-family="Helvetica,sans-Serif" font-size="11.00">&lt; 16</text>
-<polygon fill="#ffffff" stroke="transparent" points="773.5,-831 773.5,-847 840.5,-847 840.5,-831 773.5,-831"/>
-<text text-anchor="start" x="803.5" y="-836.2" font-family="Helvetica,sans-Serif" font-size="11.00"> &#160;</text>
-<polygon fill="#ffffff" stroke="transparent" points="840.5,-831 840.5,-847 916.5,-847 916.5,-831 840.5,-831"/>
-<text text-anchor="start" x="898.5" y="-836.2" font-family="Helvetica,sans-Serif" font-size="11.00">2 &gt;</text>
-<polygon fill="black" stroke="black" points="773.5,-831 773.5,-847 773.5,-847 773.5,-831 773.5,-831"/>
-<polygon fill="black" stroke="black" points="840.5,-831 840.5,-847 840.5,-847 840.5,-831 840.5,-831"/>
+<polygon fill="none" stroke="black" points="690.5,-844 690.5,-866 917.5,-866 917.5,-844 690.5,-844"/>
+<image xlink:href="../../images/foreignKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="695.5" y="-861"/>
+<text text-anchor="start" x="710.5" y="-852.2" font-family="Helvetica,sans-Serif" font-size="11.00">cof_ocorrenciaentrega_id</text>
+<polygon fill="none" stroke="black" points="690.5,-826 690.5,-844 917.5,-844 917.5,-826 690.5,-826"/>
+<text text-anchor="start" x="693.5" y="-832.2" font-family="Helvetica,sans-Serif" font-size="11.00">...</text>
+<polygon fill="#ffffff" stroke="transparent" points="690.5,-808 690.5,-826 917.5,-826 917.5,-808 690.5,-808"/>
+<polygon fill="none" stroke="black" points="690.5,-808 690.5,-826 917.5,-826 917.5,-808 690.5,-808"/>
+<polygon fill="#ffffff" stroke="transparent" points="691.5,-809 691.5,-825 773.5,-825 773.5,-809 691.5,-809"/>
+<text text-anchor="start" x="693.5" y="-814.2" font-family="Helvetica,sans-Serif" font-size="11.00">&lt; 17</text>
+<polygon fill="#ffffff" stroke="transparent" points="773.5,-809 773.5,-825 840.5,-825 840.5,-809 773.5,-809"/>
+<text text-anchor="start" x="803.5" y="-814.2" font-family="Helvetica,sans-Serif" font-size="11.00"> &#160;</text>
+<polygon fill="#ffffff" stroke="transparent" points="840.5,-809 840.5,-825 916.5,-825 916.5,-809 840.5,-809"/>
+<text text-anchor="start" x="898.5" y="-814.2" font-family="Helvetica,sans-Serif" font-size="11.00">3 &gt;</text>
+<polygon fill="black" stroke="black" points="773.5,-809 773.5,-825 773.5,-825 773.5,-809 773.5,-809"/>
+<polygon fill="black" stroke="black" points="840.5,-809 840.5,-825 840.5,-825 840.5,-809 840.5,-809"/>
 </a>
 </g>
 </g>
@@ -356,66 +359,66 @@
 <g id="node4" class="node">
 <title>lbr_eventonfe</title>
 <g id="a_node4"><a xlink:href="../../tables/lbr_eventonfe.html" xlink:title="lbr_eventonfe" target="_top">
-<polygon fill="#ffffff" stroke="transparent" points="724.5,-535 724.5,-791 882.5,-791 882.5,-535 724.5,-535"/>
-<polygon fill="#f5f5f5" stroke="transparent" points="724.5,-769 724.5,-791 882.5,-791 882.5,-769 724.5,-769"/>
-<polygon fill="none" stroke="black" points="724.5,-769 724.5,-791 882.5,-791 882.5,-769 724.5,-769"/>
-<text text-anchor="start" x="729.5" y="-778.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">lbr_eventonfe</text>
-<text text-anchor="start" x="847.5" y="-777.2" font-family="Helvetica,sans-Serif" font-size="11.00">[table]</text>
-<polygon fill="none" stroke="black" points="724.5,-747 724.5,-769 882.5,-769 882.5,-747 724.5,-747"/>
-<image xlink:href="../../images/primaryKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="729.5" y="-764"/>
-<text text-anchor="start" x="744.5" y="-755.2" font-family="Helvetica,sans-Serif" font-size="11.00">lbr_eventonfe_id</text>
-<polygon fill="none" stroke="black" points="724.5,-725 724.5,-747 882.5,-747 882.5,-725 724.5,-725"/>
-<image xlink:href="../../images/foreignKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="729.5" y="-742"/>
-<text text-anchor="start" x="744.5" y="-733.2" font-family="Helvetica,sans-Serif" font-size="11.00">lbr_docfiscal_id</text>
-<polygon fill="#ffffff" stroke="transparent" points="724.5,-703 724.5,-725 882.5,-725 882.5,-703 724.5,-703"/>
-<polygon fill="none" stroke="black" points="724.5,-703 724.5,-725 882.5,-725 882.5,-703 724.5,-703"/>
-<text text-anchor="start" x="744.5" y="-711.2" font-family="Helvetica,sans-Serif" font-size="11.00">lbr_eventonfe_uu</text>
-<polygon fill="none" stroke="black" points="724.5,-681 724.5,-703 882.5,-703 882.5,-681 724.5,-681"/>
-<image xlink:href="../../images/foreignKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="729.5" y="-698"/>
-<text text-anchor="start" x="744.5" y="-689.2" font-family="Helvetica,sans-Serif" font-size="11.00">cof_dfe_id</text>
-<polygon fill="none" stroke="black" points="724.5,-659 724.5,-681 882.5,-681 882.5,-659 724.5,-659"/>
-<image xlink:href="../../images/foreignKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="729.5" y="-676"/>
-<text text-anchor="start" x="744.5" y="-667.2" font-family="Helvetica,sans-Serif" font-size="11.00">c_uom_id</text>
-<polygon fill="none" stroke="black" points="724.5,-637 724.5,-659 882.5,-659 882.5,-637 724.5,-637"/>
-<image xlink:href="../../images/foreignKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="729.5" y="-654"/>
-<text text-anchor="start" x="744.5" y="-645.2" font-family="Helvetica,sans-Serif" font-size="11.00">lbr_tpeventoaut_id</text>
-<polygon fill="none" stroke="black" points="724.5,-615 724.5,-637 882.5,-637 882.5,-615 724.5,-615"/>
-<image xlink:href="../../images/foreignKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="729.5" y="-632"/>
-<text text-anchor="start" x="744.5" y="-623.2" font-family="Helvetica,sans-Serif" font-size="11.00">lbr_nitem_id</text>
-<polygon fill="none" stroke="black" points="724.5,-593 724.5,-615 882.5,-615 882.5,-593 724.5,-593"/>
-<image xlink:href="../../images/foreignKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="729.5" y="-610"/>
-<text text-anchor="start" x="744.5" y="-601.2" font-family="Helvetica,sans-Serif" font-size="11.00">pag_ufpag_id</text>
-<polygon fill="none" stroke="black" points="724.5,-571 724.5,-593 882.5,-593 882.5,-571 724.5,-571"/>
-<image xlink:href="../../images/foreignKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="729.5" y="-588"/>
-<text text-anchor="start" x="744.5" y="-579.2" font-family="Helvetica,sans-Serif" font-size="11.00">pag_ufreceb_id</text>
-<polygon fill="none" stroke="black" points="724.5,-553 724.5,-571 882.5,-571 882.5,-553 724.5,-553"/>
-<text text-anchor="start" x="727.5" y="-559.2" font-family="Helvetica,sans-Serif" font-size="11.00">...</text>
-<polygon fill="#ffffff" stroke="transparent" points="724.5,-535 724.5,-553 882.5,-553 882.5,-535 724.5,-535"/>
-<polygon fill="none" stroke="black" points="724.5,-535 724.5,-553 882.5,-553 882.5,-535 724.5,-535"/>
-<polygon fill="#ffffff" stroke="transparent" points="725.5,-536 725.5,-552 780.5,-552 780.5,-536 725.5,-536"/>
-<text text-anchor="start" x="727.5" y="-541.2" font-family="Helvetica,sans-Serif" font-size="11.00">&lt; 7</text>
-<polygon fill="#ffffff" stroke="transparent" points="780.5,-536 780.5,-552 826.5,-552 826.5,-536 780.5,-536"/>
-<text text-anchor="start" x="800" y="-541.2" font-family="Helvetica,sans-Serif" font-size="11.00"> &#160;</text>
-<polygon fill="#ffffff" stroke="transparent" points="826.5,-536 826.5,-552 881.5,-552 881.5,-536 826.5,-536"/>
-<text text-anchor="start" x="863.5" y="-541.2" font-family="Helvetica,sans-Serif" font-size="11.00">1 &gt;</text>
-<polygon fill="black" stroke="black" points="780.5,-536 780.5,-552 780.5,-552 780.5,-536 780.5,-536"/>
-<polygon fill="black" stroke="black" points="826.5,-536 826.5,-552 826.5,-552 826.5,-536 826.5,-536"/>
+<polygon fill="#ffffff" stroke="transparent" points="724.5,-524 724.5,-780 882.5,-780 882.5,-524 724.5,-524"/>
+<polygon fill="#f5f5f5" stroke="transparent" points="724.5,-758 724.5,-780 882.5,-780 882.5,-758 724.5,-758"/>
+<polygon fill="none" stroke="black" points="724.5,-758 724.5,-780 882.5,-780 882.5,-758 724.5,-758"/>
+<text text-anchor="start" x="729.5" y="-767.2" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">lbr_eventonfe</text>
+<text text-anchor="start" x="847.5" y="-766.2" font-family="Helvetica,sans-Serif" font-size="11.00">[table]</text>
+<polygon fill="none" stroke="black" points="724.5,-736 724.5,-758 882.5,-758 882.5,-736 724.5,-736"/>
+<image xlink:href="../../images/primaryKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="729.5" y="-753"/>
+<text text-anchor="start" x="744.5" y="-744.2" font-family="Helvetica,sans-Serif" font-size="11.00">lbr_eventonfe_id</text>
+<polygon fill="none" stroke="black" points="724.5,-714 724.5,-736 882.5,-736 882.5,-714 724.5,-714"/>
+<image xlink:href="../../images/foreignKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="729.5" y="-731"/>
+<text text-anchor="start" x="744.5" y="-722.2" font-family="Helvetica,sans-Serif" font-size="11.00">lbr_docfiscal_id</text>
+<polygon fill="#ffffff" stroke="transparent" points="724.5,-692 724.5,-714 882.5,-714 882.5,-692 724.5,-692"/>
+<polygon fill="none" stroke="black" points="724.5,-692 724.5,-714 882.5,-714 882.5,-692 724.5,-692"/>
+<text text-anchor="start" x="744.5" y="-700.2" font-family="Helvetica,sans-Serif" font-size="11.00">lbr_eventonfe_uu</text>
+<polygon fill="none" stroke="black" points="724.5,-670 724.5,-692 882.5,-692 882.5,-670 724.5,-670"/>
+<image xlink:href="../../images/foreignKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="729.5" y="-687"/>
+<text text-anchor="start" x="744.5" y="-678.2" font-family="Helvetica,sans-Serif" font-size="11.00">cof_dfe_id</text>
+<polygon fill="none" stroke="black" points="724.5,-648 724.5,-670 882.5,-670 882.5,-648 724.5,-648"/>
+<image xlink:href="../../images/foreignKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="729.5" y="-665"/>
+<text text-anchor="start" x="744.5" y="-656.2" font-family="Helvetica,sans-Serif" font-size="11.00">c_uom_id</text>
+<polygon fill="none" stroke="black" points="724.5,-626 724.5,-648 882.5,-648 882.5,-626 724.5,-626"/>
+<image xlink:href="../../images/foreignKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="729.5" y="-643"/>
+<text text-anchor="start" x="744.5" y="-634.2" font-family="Helvetica,sans-Serif" font-size="11.00">lbr_tpeventoaut_id</text>
+<polygon fill="none" stroke="black" points="724.5,-604 724.5,-626 882.5,-626 882.5,-604 724.5,-604"/>
+<image xlink:href="../../images/foreignKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="729.5" y="-621"/>
+<text text-anchor="start" x="744.5" y="-612.2" font-family="Helvetica,sans-Serif" font-size="11.00">lbr_nitem_id</text>
+<polygon fill="none" stroke="black" points="724.5,-582 724.5,-604 882.5,-604 882.5,-582 724.5,-582"/>
+<image xlink:href="../../images/foreignKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="729.5" y="-599"/>
+<text text-anchor="start" x="744.5" y="-590.2" font-family="Helvetica,sans-Serif" font-size="11.00">pag_ufpag_id</text>
+<polygon fill="none" stroke="black" points="724.5,-560 724.5,-582 882.5,-582 882.5,-560 724.5,-560"/>
+<image xlink:href="../../images/foreignKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="729.5" y="-577"/>
+<text text-anchor="start" x="744.5" y="-568.2" font-family="Helvetica,sans-Serif" font-size="11.00">pag_ufreceb_id</text>
+<polygon fill="none" stroke="black" points="724.5,-542 724.5,-560 882.5,-560 882.5,-542 724.5,-542"/>
+<text text-anchor="start" x="727.5" y="-548.2" font-family="Helvetica,sans-Serif" font-size="11.00">...</text>
+<polygon fill="#ffffff" stroke="transparent" points="724.5,-524 724.5,-542 882.5,-542 882.5,-524 724.5,-524"/>
+<polygon fill="none" stroke="black" points="724.5,-524 724.5,-542 882.5,-542 882.5,-524 724.5,-524"/>
+<polygon fill="#ffffff" stroke="transparent" points="725.5,-525 725.5,-541 780.5,-541 780.5,-525 725.5,-525"/>
+<text text-anchor="start" x="727.5" y="-530.2" font-family="Helvetica,sans-Serif" font-size="11.00">&lt; 7</text>
+<polygon fill="#ffffff" stroke="transparent" points="780.5,-525 780.5,-541 826.5,-541 826.5,-525 780.5,-525"/>
+<text text-anchor="start" x="800" y="-530.2" font-family="Helvetica,sans-Serif" font-size="11.00"> &#160;</text>
+<polygon fill="#ffffff" stroke="transparent" points="826.5,-525 826.5,-541 881.5,-541 881.5,-525 826.5,-525"/>
+<text text-anchor="start" x="863.5" y="-530.2" font-family="Helvetica,sans-Serif" font-size="11.00">1 &gt;</text>
+<polygon fill="black" stroke="black" points="780.5,-525 780.5,-541 780.5,-541 780.5,-525 780.5,-525"/>
+<polygon fill="black" stroke="black" points="826.5,-525 826.5,-541 826.5,-541 826.5,-525 826.5,-525"/>
 </a>
 </g>
 </g>
 <!-- lbr_eventonfe&#45;&gt;cof_dfe -->
 <g id="edge4" class="edge">
 <title>lbr_eventonfe:w&#45;&gt;cof_dfe:e</title>
-<path fill="none" stroke="black" d="M709,-689.71C681.43,-679.79 684.84,-640.44 649,-627 512.5,-575.82 432.85,-533.51 321,-627 240.26,-694.48 384.22,-860 279,-860"/>
-<polygon fill="black" stroke="black" points="715.6,-690.75 722.94,-695.56 719.55,-691.38 723.5,-692 723.5,-692 723.5,-692 719.55,-691.38 724.06,-688.44 715.6,-690.75 715.6,-690.75"/>
-<ellipse fill="none" stroke="black" cx="712.44" cy="-690.25" rx="3.2" ry="3.2"/>
+<path fill="none" stroke="black" d="M709.09,-678.86C683.23,-670.22 682.58,-637.89 649,-627 510.33,-582.03 432.85,-533.51 321,-627 240.26,-694.48 384.22,-860 279,-860"/>
+<polygon fill="black" stroke="black" points="715.59,-679.82 722.97,-684.56 719.54,-680.41 723.5,-681 723.5,-681 723.5,-681 719.54,-680.41 724.03,-677.44 715.59,-679.82 715.59,-679.82"/>
+<ellipse fill="none" stroke="black" cx="712.42" cy="-679.35" rx="3.2" ry="3.2"/>
 </g>
 <!-- lbr_eventonfe&#45;&gt;lbr_docfiscal -->
 <g id="edge5" class="edge">
 <title>lbr_eventonfe:w&#45;&gt;lbr_docfiscal:e</title>
-<path fill="none" stroke="black" d="M709.01,-738.52C685.29,-748.49 694.06,-786.31 682,-820 668.78,-856.95 681.24,-992 642,-992"/>
-<polygon fill="black" stroke="black" points="715.62,-737.37 724.12,-739.55 719.56,-736.68 723.5,-736 723.5,-736 723.5,-736 719.56,-736.68 722.88,-732.45 715.62,-737.37 715.62,-737.37"/>
-<ellipse fill="none" stroke="black" cx="712.47" cy="-737.92" rx="3.2" ry="3.2"/>
+<path fill="none" stroke="black" d="M709.14,-727.63C688.44,-736.82 693.1,-768.53 682,-798 666.49,-839.19 686.02,-992 642,-992"/>
+<polygon fill="black" stroke="black" points="715.63,-726.44 724.15,-728.54 719.57,-725.72 723.5,-725 723.5,-725 723.5,-725 719.57,-725.72 722.85,-721.46 715.63,-726.44 715.63,-726.44"/>
+<ellipse fill="none" stroke="black" cx="712.48" cy="-727.02" rx="3.2" ry="3.2"/>
 </g>
 </g>
 </svg>

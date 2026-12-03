@@ -123,8 +123,18 @@
                                                 <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
                                             </tr>
                                             <tr>
+                                                <td title="cof_listaetiquetahu.cof_packinglist_id references cof_packinglist.cof_packinglist_id via cofpackinglist_coflistaetiquetahu"><a href='cof_listaetiquetahu.html'>cof_listaetiquetahu</a><span class='relatedKey'>.cof_packinglist_id</span></td>
+                                                <td class="constraint detail">cofpackinglist_coflistaetiquetahu</td>
+                                                <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
+                                            </tr>
+                                            <tr>
                                                 <td title="cof_mdfe.cof_packinglist_id references cof_packinglist.cof_packinglist_id via cofpackinglist_cofmdfe"><a href='cof_mdfe.html'>cof_mdfe</a><span class='relatedKey'>.cof_packinglist_id</span></td>
                                                 <td class="constraint detail">cofpackinglist_cofmdfe</td>
+                                                <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
+                                            </tr>
+                                            <tr>
+                                                <td title="cof_montagemvolume.cof_packinglist_id references cof_packinglist.cof_packinglist_id via cofpackinglist_cofmontagemvolume"><a href='cof_montagemvolume.html'>cof_montagemvolume</a><span class='relatedKey'>.cof_packinglist_id</span></td>
+                                                <td class="constraint detail">cofpackinglist_cofmontagemvolume</td>
                                                 <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
                                             </tr>
                                             <tr>
@@ -1497,6 +1507,79 @@
                                     </td>
                                     <td></td>
                                 </tr>
+                                <tr>
+                                    <td><span id="cof_justificativapendencia">cof_justificativapendencia</span></td>
+                                    <td>varchar</td>
+                                    <td>2000</td>
+                                    <td title='nullable'>√</td>
+                                    <td title=''></td>
+                                    <td>NULL::character varying</td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td><span id="cof_isembarcado">cof_isembarcado</span></td>
+                                    <td>bpchar</td>
+                                    <td>1</td>
+                                    <td title=''></td>
+                                    <td title=''></td>
+                                    <td>&#39;N&#39;::bpchar</td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td><span id="cof_dataembarque">cof_dataembarque</span></td>
+                                    <td>timestamp</td>
+                                    <td>29,6</td>
+                                    <td title='nullable'>√</td>
+                                    <td title=''></td>
+                                    <td>null</td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td></td>
+                                </tr>
+                                <tr>
+                                    <td class='foreignKey' title='Foreign Key'><i class='icon ion-key iconkey' style='padding-left: 5px;'></i><span id="cof_usuarioembarque_id">cof_usuarioembarque_id</span></td>
+                                    <td>numeric</td>
+                                    <td>10</td>
+                                    <td title='nullable'>√</td>
+                                    <td title=''></td>
+                                    <td>NULL::numeric</td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                            <tr>
+                                                <td title="cof_packinglist.cof_usuarioembarque_id references ad_user.ad_user_id via cofusuarioembarque_cofpackinglist"><a href='ad_user.html'>ad_user</a><span class='relatedKey'>.ad_user_id</span></td>
+                                                <td class="constraint detail">cofusuarioembarque_cofpackinglist</td>
+                                                <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
+                                            </tr>
+                                        </table>
+                                    </td>
+                                    <td></td>
+                                </tr>
                                 </tbody>
                             </table>
                         </div>
@@ -1568,12 +1651,16 @@
                                 </thead>
                                 <tbody>
                                 <tr>
-                                    <td>cof_packinglist_cte_istomadoremissor_check</td>
-                                    <td>((cte_istomadoremissor &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
+                                    <td>cof_packinglist_cof_isprinted_check</td>
+                                    <td>((cof_isprinted &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
                                 <tr>
                                     <td>cof_packinglist_cte_istomadorremetenteeminfe_check</td>
                                     <td>((cte_istomadorremetenteeminfe &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
+                                </tr>
+                                <tr>
+                                    <td>cof_packinglist_cof_isembarcado_check</td>
+                                    <td>((cof_isembarcado &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
                                 <tr>
                                     <td>cof_packinglist_isactive_check</td>
@@ -1584,16 +1671,16 @@
                                     <td>((cof_iscteautomatizado &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
                                 <tr>
+                                    <td>cof_packinglist_cte_istomadoremissor_check</td>
+                                    <td>((cte_istomadoremissor &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
+                                </tr>
+                                <tr>
                                     <td>cof_packinglist_cte_isremetenteemissor_check</td>
                                     <td>((cte_isremetenteemissor &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
                                 <tr>
                                     <td>cof_packinglist_issotrx_check</td>
                                     <td>((issotrx &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
-                                </tr>
-                                <tr>
-                                    <td>cof_packinglist_cof_isprinted_check</td>
-                                    <td>((cof_isprinted &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
                                 </tbody>
                             </table>

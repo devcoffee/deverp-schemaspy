@@ -198,6 +198,11 @@
                                                 <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
                                             </tr>
                                             <tr>
+                                                <td title="cof_montagemvolumelinha.m_warehouse_id references m_warehouse.m_warehouse_id via mwarehouse_cofmontagemvolumelinha"><a href='cof_montagemvolumelinha.html'>cof_montagemvolumelinha</a><span class='relatedKey'>.m_warehouse_id</span></td>
+                                                <td class="constraint detail">mwarehouse_cofmontagemvolumelinha</td>
+                                                <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
+                                            </tr>
+                                            <tr>
                                                 <td title="cof_ordemservico.m_warehouse_id references m_warehouse.m_warehouse_id via mwarehouse_cofordemservico"><a href='cof_ordemservico.html'>cof_ordemservico</a><span class='relatedKey'>.m_warehouse_id</span></td>
                                                 <td class="constraint detail">mwarehouse_cofordemservico</td>
                                                 <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
@@ -930,6 +935,10 @@
                                 </thead>
                                 <tbody>
                                 <tr>
+                                    <td>m_warehouse_lbr_isthirdparty_check</td>
+                                    <td>((lbr_isthirdparty &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
+                                </tr>
+                                <tr>
                                     <td>m_warehouse_isactive_check</td>
                                     <td>((isactive &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
@@ -938,8 +947,8 @@
                                     <td>((cof_considerarabascompra &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
                                 <tr>
-                                    <td>m_warehouse_cof_isnaopermitirqtddispneg_check</td>
-                                    <td>((cof_isnaopermitirqtddispneg &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
+                                    <td>m_warehouse_isdisallownegativeinv_check</td>
+                                    <td>((isdisallownegativeinv &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
                                 <tr>
                                     <td>m_warehouse_isintransit_check</td>
@@ -950,12 +959,8 @@
                                     <td>((isdisableinventorypopup &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
                                 <tr>
-                                    <td>m_warehouse_lbr_isthirdparty_check</td>
-                                    <td>((lbr_isthirdparty &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
-                                </tr>
-                                <tr>
-                                    <td>m_warehouse_isdisallownegativeinv_check</td>
-                                    <td>((isdisallownegativeinv &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
+                                    <td>m_warehouse_cof_isnaopermitirqtddispneg_check</td>
+                                    <td>((cof_isnaopermitirqtddispneg &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
                                 </tbody>
                             </table>

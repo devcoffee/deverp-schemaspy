@@ -1758,7 +1758,7 @@
 <g id="node22" class="node">
 <title>cof_packinglist</title>
 <g id="a_node22"><a xlink:href="../../tables/cof_packinglist.html" xlink:title="cof_packinglist" target="_top">
-<polygon fill="#ffffff" stroke="transparent" points="1809.5,-2042.36 1809.5,-2386.36 2060.5,-2386.36 2060.5,-2042.36 1809.5,-2042.36"/>
+<polygon fill="#ffffff" stroke="transparent" points="1809.5,-2020.36 1809.5,-2386.36 2060.5,-2386.36 2060.5,-2020.36 1809.5,-2020.36"/>
 <polygon fill="#f5f5f5" stroke="transparent" points="1810,-2364.36 1810,-2386.36 2061,-2386.36 2061,-2364.36 1810,-2364.36"/>
 <polygon fill="none" stroke="black" points="1810,-2364.36 1810,-2386.36 2061,-2386.36 2061,-2364.36 1810,-2364.36"/>
 <text text-anchor="start" x="1815" y="-2373.56" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">cof_packinglist</text>
@@ -1802,18 +1802,21 @@
 <polygon fill="none" stroke="black" points="1810,-2078.36 1810,-2100.36 2061,-2100.36 2061,-2078.36 1810,-2078.36"/>
 <image xlink:href="../../images/foreignKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="1815" y="-2095.36"/>
 <text text-anchor="start" x="1830" y="-2086.56" font-family="Helvetica,sans-Serif" font-size="11.00">cte_cte_id</text>
-<polygon fill="none" stroke="black" points="1810,-2060.36 1810,-2078.36 2061,-2078.36 2061,-2060.36 1810,-2060.36"/>
-<text text-anchor="start" x="1813" y="-2066.56" font-family="Helvetica,sans-Serif" font-size="11.00">...</text>
-<polygon fill="#ffffff" stroke="transparent" points="1810,-2042.36 1810,-2060.36 2061,-2060.36 2061,-2042.36 1810,-2042.36"/>
-<polygon fill="none" stroke="black" points="1810,-2042.36 1810,-2060.36 2061,-2060.36 2061,-2042.36 1810,-2042.36"/>
-<polygon fill="#ffffff" stroke="transparent" points="1811,-2043.36 1811,-2059.36 1901,-2059.36 1901,-2043.36 1811,-2043.36"/>
-<text text-anchor="start" x="1813" y="-2048.56" font-family="Helvetica,sans-Serif" font-size="11.00">&lt; 11</text>
-<polygon fill="#ffffff" stroke="transparent" points="1901,-2043.36 1901,-2059.36 1976,-2059.36 1976,-2043.36 1901,-2043.36"/>
-<text text-anchor="start" x="1935" y="-2048.56" font-family="Helvetica,sans-Serif" font-size="11.00"> &#160;</text>
-<polygon fill="#ffffff" stroke="transparent" points="1976,-2043.36 1976,-2059.36 2060,-2059.36 2060,-2043.36 1976,-2043.36"/>
-<text text-anchor="start" x="2042" y="-2048.56" font-family="Helvetica,sans-Serif" font-size="11.00">5 &gt;</text>
-<polygon fill="black" stroke="black" points="1901,-2043.36 1901,-2059.36 1901,-2059.36 1901,-2043.36 1901,-2043.36"/>
-<polygon fill="black" stroke="black" points="1976,-2043.36 1976,-2059.36 1976,-2059.36 1976,-2043.36 1976,-2043.36"/>
+<polygon fill="none" stroke="black" points="1810,-2056.36 1810,-2078.36 2061,-2078.36 2061,-2056.36 1810,-2056.36"/>
+<image xlink:href="../../images/foreignKeys.png" width="11px" height="12px" preserveAspectRatio="xMinYMin meet" x="1815" y="-2073.36"/>
+<text text-anchor="start" x="1830" y="-2064.56" font-family="Helvetica,sans-Serif" font-size="11.00">cof_usuarioembarque_id</text>
+<polygon fill="none" stroke="black" points="1810,-2038.36 1810,-2056.36 2061,-2056.36 2061,-2038.36 1810,-2038.36"/>
+<text text-anchor="start" x="1813" y="-2044.56" font-family="Helvetica,sans-Serif" font-size="11.00">...</text>
+<polygon fill="#ffffff" stroke="transparent" points="1810,-2020.36 1810,-2038.36 2061,-2038.36 2061,-2020.36 1810,-2020.36"/>
+<polygon fill="none" stroke="black" points="1810,-2020.36 1810,-2038.36 2061,-2038.36 2061,-2020.36 1810,-2020.36"/>
+<polygon fill="#ffffff" stroke="transparent" points="1811,-2021.36 1811,-2037.36 1901,-2037.36 1901,-2021.36 1811,-2021.36"/>
+<text text-anchor="start" x="1813" y="-2026.56" font-family="Helvetica,sans-Serif" font-size="11.00">&lt; 12</text>
+<polygon fill="#ffffff" stroke="transparent" points="1901,-2021.36 1901,-2037.36 1976,-2037.36 1976,-2021.36 1901,-2021.36"/>
+<text text-anchor="start" x="1935" y="-2026.56" font-family="Helvetica,sans-Serif" font-size="11.00"> &#160;</text>
+<polygon fill="#ffffff" stroke="transparent" points="1976,-2021.36 1976,-2037.36 2060,-2037.36 2060,-2021.36 1976,-2021.36"/>
+<text text-anchor="start" x="2042" y="-2026.56" font-family="Helvetica,sans-Serif" font-size="11.00">7 &gt;</text>
+<polygon fill="black" stroke="black" points="1901,-2021.36 1901,-2037.36 1901,-2037.36 1901,-2021.36 1901,-2021.36"/>
+<polygon fill="black" stroke="black" points="1976,-2021.36 1976,-2037.36 1976,-2037.36 1976,-2021.36 1976,-2021.36"/>
 </a>
 </g>
 </g>
