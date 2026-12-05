@@ -12554,7 +12554,7 @@
 <polygon fill="#ffffff" stroke="transparent" points="4866.5,-31955.99 4866.5,-31971.99 4898.5,-31971.99 4898.5,-31955.99 4866.5,-31955.99"/>
 <text text-anchor="start" x="4868.5" y="-31961.19" font-family="Helvetica,sans-Serif" font-size="11.00">&lt; 2</text>
 <polygon fill="#ffffff" stroke="transparent" points="4898.5,-31955.99 4898.5,-31971.99 4967.5,-31971.99 4967.5,-31955.99 4898.5,-31955.99"/>
-<text text-anchor="start" x="4906" y="-31961.19" font-family="Helvetica,sans-Serif" font-size="11.00">2.145 rows</text>
+<text text-anchor="start" x="4906" y="-31961.19" font-family="Helvetica,sans-Serif" font-size="11.00">2.149 rows</text>
 <polygon fill="#ffffff" stroke="transparent" points="4967.5,-31955.99 4967.5,-31971.99 4998.5,-31971.99 4998.5,-31955.99 4967.5,-31955.99"/>
 <text text-anchor="start" x="4980.5" y="-31961.19" font-family="Helvetica,sans-Serif" font-size="11.00">9 &gt;</text>
 <polygon fill="black" stroke="black" points="4898.5,-31955.99 4898.5,-31971.99 4898.5,-31971.99 4898.5,-31955.99 4898.5,-31955.99"/>
@@ -26219,10 +26219,34 @@
 <polygon fill="black" stroke="black" points="5999.69,-25582.08 6005.48,-25588.67 6003.33,-25583.74 6006.97,-25585.39 6006.97,-25585.39 6006.97,-25585.39 6003.33,-25583.74 6008.46,-25582.12 5999.69,-25582.08 5999.69,-25582.08"/>
 <ellipse fill="none" stroke="black" cx="5996.78" cy="-25580.75" rx="3.2" ry="3.2"/>
 </g>
-<!-- c_rfqline -->
+<!-- c_revenuerecognition -->
 <g id="node375" class="node">
+<title>c_revenuerecognition</title>
+<g id="a_node375"><a xlink:href="../../tables/c_revenuerecognition.html" xlink:title="c_revenuerecognition" target="_top">
+<polygon fill="#ffffff" stroke="transparent" points="4834,-51215.99 4834,-51273.99 5031,-51273.99 5031,-51215.99 4834,-51215.99"/>
+<polygon fill="#f5f5f5" stroke="transparent" points="4834.5,-51251.99 4834.5,-51273.99 5031.5,-51273.99 5031.5,-51251.99 4834.5,-51251.99"/>
+<polygon fill="none" stroke="black" points="4834.5,-51251.99 4834.5,-51273.99 5031.5,-51273.99 5031.5,-51251.99 4834.5,-51251.99"/>
+<text text-anchor="start" x="4839.5" y="-51261.19" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">c_revenuerecognition</text>
+<text text-anchor="start" x="4996.5" y="-51260.19" font-family="Helvetica,sans-Serif" font-size="11.00">[table]</text>
+<polygon fill="none" stroke="black" points="4834.5,-51233.99 4834.5,-51251.99 5031.5,-51251.99 5031.5,-51233.99 4834.5,-51233.99"/>
+<text text-anchor="start" x="4837.5" y="-51240.19" font-family="Helvetica,sans-Serif" font-size="11.00">...</text>
+<polygon fill="#ffffff" stroke="transparent" points="4834.5,-51215.99 4834.5,-51233.99 5031.5,-51233.99 5031.5,-51215.99 4834.5,-51215.99"/>
+<polygon fill="none" stroke="black" points="4834.5,-51215.99 4834.5,-51233.99 5031.5,-51233.99 5031.5,-51215.99 4834.5,-51215.99"/>
+<polygon fill="#ffffff" stroke="transparent" points="4835.5,-51216.99 4835.5,-51232.99 4897.5,-51232.99 4897.5,-51216.99 4835.5,-51216.99"/>
+<text text-anchor="start" x="4837.5" y="-51222.19" font-family="Helvetica,sans-Serif" font-size="11.00"> &#160;</text>
+<polygon fill="#ffffff" stroke="transparent" points="4897.5,-51216.99 4897.5,-51232.99 4959.5,-51232.99 4959.5,-51216.99 4897.5,-51216.99"/>
+<text text-anchor="start" x="4925" y="-51222.19" font-family="Helvetica,sans-Serif" font-size="11.00"> &#160;</text>
+<polygon fill="#ffffff" stroke="transparent" points="4959.5,-51216.99 4959.5,-51232.99 5030.5,-51232.99 5030.5,-51216.99 4959.5,-51216.99"/>
+<text text-anchor="start" x="5012.5" y="-51222.19" font-family="Helvetica,sans-Serif" font-size="11.00">3 &gt;</text>
+<polygon fill="black" stroke="black" points="4897.5,-51216.99 4897.5,-51232.99 4897.5,-51232.99 4897.5,-51216.99 4897.5,-51216.99"/>
+<polygon fill="black" stroke="black" points="4959.5,-51216.99 4959.5,-51232.99 4959.5,-51232.99 4959.5,-51216.99 4959.5,-51216.99"/>
+</a>
+</g>
+</g>
+<!-- c_rfqline -->
+<g id="node376" class="node">
 <title>c_rfqline</title>
-<g id="a_node375"><a xlink:href="../../tables/c_rfqline.html" xlink:title="c_rfqline" target="_top">
+<g id="a_node376"><a xlink:href="../../tables/c_rfqline.html" xlink:title="c_rfqline" target="_top">
 <polygon fill="#ffffff" stroke="transparent" points="14808,-22193.99 14808,-22251.99 14910,-22251.99 14910,-22193.99 14808,-22193.99"/>
 <polygon fill="#f5f5f5" stroke="transparent" points="14808,-22229.99 14808,-22251.99 14910,-22251.99 14910,-22229.99 14808,-22229.99"/>
 <polygon fill="none" stroke="black" points="14808,-22229.99 14808,-22251.99 14910,-22251.99 14910,-22229.99 14808,-22229.99"/>
@@ -26263,30 +26287,6 @@
 <path fill="none" stroke="black" d="M14785.03,-22222.99C14671.42,-22222.99 14445.34,-22222.99 14253.5,-22222.99 14253.5,-22222.99 14253.5,-22222.99 11648.5,-22222.99 11540.68,-22222.99 9786.77,-22180.37 9708,-22253.99 9643.81,-22313.98 9732.53,-22581.58 9675,-22647.99 9586.9,-22749.68 9499.73,-22654.6 9380,-22715.99 9362.63,-22724.9 9362.67,-22733.35 9347,-22744.99 9223.44,-22836.77 9132.08,-22795.94 9053,-22927.99 8995.11,-23024.66 9098.5,-23353.15 9020,-23433.99 8980.66,-23474.51 8805.89,-23417.04 8767,-23457.99 8708.48,-23519.6 8756.3,-24140 8734,-24221.99 8671.55,-24451.64 8333.75,-24952.85 8232,-25167.99 8215.73,-25202.39 8216.35,-25213.13 8199,-25246.99 7997.44,-25640.31 7899.81,-25711.72 7678,-26093.99 7286.31,-26769.04 7243.36,-26969.28 6836,-27634.99 6722.31,-27820.79 6705.95,-27878.3 6560,-28039.99 6445.88,-28166.42 6350.78,-28138.7 6267,-28286.99 6221.18,-28368.1 6296.31,-28424.74 6234,-28493.99 6054.8,-28693.15 5912.33,-28587.71 5652,-28650.99 5535.78,-28679.24 5464.2,-28614.99 5389,-28707.99 5361.01,-28742.61 5357.69,-41485.5 5356,-41529.99 5327.59,-42275.72 5239.58,-43185.24 5221.33,-43368.8"/>
 <polygon fill="black" stroke="black" points="14791.64,-22222.99 14799.64,-22226.59 14795.64,-22222.99 14799.64,-22222.99 14799.64,-22222.99 14799.64,-22222.99 14795.64,-22222.99 14799.64,-22219.39 14791.64,-22222.99 14791.64,-22222.99"/>
 <ellipse fill="none" stroke="black" cx="14788.44" cy="-22222.99" rx="3.2" ry="3.2"/>
-</g>
-<!-- c_revenuerecognition -->
-<g id="node376" class="node">
-<title>c_revenuerecognition</title>
-<g id="a_node376"><a xlink:href="../../tables/c_revenuerecognition.html" xlink:title="c_revenuerecognition" target="_top">
-<polygon fill="#ffffff" stroke="transparent" points="4834,-51215.99 4834,-51273.99 5031,-51273.99 5031,-51215.99 4834,-51215.99"/>
-<polygon fill="#f5f5f5" stroke="transparent" points="4834.5,-51251.99 4834.5,-51273.99 5031.5,-51273.99 5031.5,-51251.99 4834.5,-51251.99"/>
-<polygon fill="none" stroke="black" points="4834.5,-51251.99 4834.5,-51273.99 5031.5,-51273.99 5031.5,-51251.99 4834.5,-51251.99"/>
-<text text-anchor="start" x="4839.5" y="-51261.19" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">c_revenuerecognition</text>
-<text text-anchor="start" x="4996.5" y="-51260.19" font-family="Helvetica,sans-Serif" font-size="11.00">[table]</text>
-<polygon fill="none" stroke="black" points="4834.5,-51233.99 4834.5,-51251.99 5031.5,-51251.99 5031.5,-51233.99 4834.5,-51233.99"/>
-<text text-anchor="start" x="4837.5" y="-51240.19" font-family="Helvetica,sans-Serif" font-size="11.00">...</text>
-<polygon fill="#ffffff" stroke="transparent" points="4834.5,-51215.99 4834.5,-51233.99 5031.5,-51233.99 5031.5,-51215.99 4834.5,-51215.99"/>
-<polygon fill="none" stroke="black" points="4834.5,-51215.99 4834.5,-51233.99 5031.5,-51233.99 5031.5,-51215.99 4834.5,-51215.99"/>
-<polygon fill="#ffffff" stroke="transparent" points="4835.5,-51216.99 4835.5,-51232.99 4897.5,-51232.99 4897.5,-51216.99 4835.5,-51216.99"/>
-<text text-anchor="start" x="4837.5" y="-51222.19" font-family="Helvetica,sans-Serif" font-size="11.00"> &#160;</text>
-<polygon fill="#ffffff" stroke="transparent" points="4897.5,-51216.99 4897.5,-51232.99 4959.5,-51232.99 4959.5,-51216.99 4897.5,-51216.99"/>
-<text text-anchor="start" x="4925" y="-51222.19" font-family="Helvetica,sans-Serif" font-size="11.00"> &#160;</text>
-<polygon fill="#ffffff" stroke="transparent" points="4959.5,-51216.99 4959.5,-51232.99 5030.5,-51232.99 5030.5,-51216.99 4959.5,-51216.99"/>
-<text text-anchor="start" x="5012.5" y="-51222.19" font-family="Helvetica,sans-Serif" font-size="11.00">3 &gt;</text>
-<polygon fill="black" stroke="black" points="4897.5,-51216.99 4897.5,-51232.99 4897.5,-51232.99 4897.5,-51216.99 4897.5,-51216.99"/>
-<polygon fill="black" stroke="black" points="4959.5,-51216.99 4959.5,-51232.99 4959.5,-51232.99 4959.5,-51216.99 4959.5,-51216.99"/>
-</a>
-</g>
 </g>
 <!-- cof_montagemvolume -->
 <g id="node377" class="node">
