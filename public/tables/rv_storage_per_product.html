@@ -720,6 +720,23 @@
                                     </td>
                                     <td></td>
                                 </tr>
+                                <tr>
+                                    <td><span id="rv_storage_per_product_uu">rv_storage_per_product_uu</span></td>
+                                    <td>varchar</td>
+                                    <td>2147483647</td>
+                                    <td title='nullable'>√</td>
+                                    <td title=''></td>
+                                    <td>null</td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td>
+                                        <table border='0' cellspacing='0' cellpadding='0'>
+                                        </table>
+                                    </td>
+                                    <td></td>
+                                </tr>
                                 </tbody>
                             </table>
                         </div>
@@ -758,7 +775,7 @@
                             </div>
                         </div>
                         <div class="box-body">
-                            <textarea id="sql-script-codemirror" name="sql-script-codemirror" rows="" style="display: none;">SELECT strg.ad_client_id,&#10;    strg.ad_org_id,&#10;    p.m_product_id,&#10;    p.value,&#10;    p.name,&#10;    p.description,&#10;    p.upc,&#10;    p.sku,&#10;    p.c_uom_id,&#10;    p.m_product_category_id,&#10;    p.classification,&#10;    p.weight,&#10;    p.volume,&#10;    p.versionno,&#10;    p.guaranteedays,&#10;    p.guaranteedaysmin,&#10;    strg.sumqtyonhand,&#10;    strg.sumqtyavailable,&#10;    p.issold,&#10;    strg.sumqtyordered,&#10;    p.lbr_productcategory_id,&#10;    strg.sumqtyreserved,&#10;    l.m_locator_id,&#10;    l.m_warehouse_id,&#10;    p.cof_producttype_id,&#10;    p.cof_productclass_id,&#10;    p.cof_productgroup_id,&#10;    p.cof_grupofornecedor_id,&#10;    ((strg.sumqtyonhand - strg.sumqtyreserved) + strg.sumqtyordered) AS cof_provisaoestoque,&#10;        CASE&#10;            WHEN (((strg.sumqtyonhand - strg.sumqtyreserved) + strg.sumqtyordered) &lt; (0)::numeric) THEN &#39;N&#39;::text&#10;            ELSE &#39;P&#39;::text&#10;        END AS cof_tipoprovisaoestoque,&#10;    p.producttype,&#10;    p.cof_abc,&#10;    p.unitsperpallet,&#10;    p.cof_qtymincomercial,&#10;        CASE&#10;            WHEN ((strg.sumqtyonhand &#61; (0)::numeric) AND (strg.sumqtyreserved &#61; (0)::numeric) AND (strg.sumqtyordered &#61; (0)::numeric)) THEN &#39;Y&#39;::text&#10;            ELSE &#39;N&#39;::text&#10;        END AS cof_isqtdzerada,&#10;    p.isactive&#10;   FROM ((m_product p&#10;     JOIN ( SELECT rv_storage.m_product_id,&#10;            rv_storage.m_locator_id,&#10;            sum(rv_storage.qtyonhand) AS sumqtyonhand,&#10;            sum(rv_storage.qtyavailable) AS sumqtyavailable,&#10;            sum(rv_storage.qtyordered) AS sumqtyordered,&#10;            sum(rv_storage.qtyreserved) AS sumqtyreserved,&#10;            rv_storage.ad_client_id,&#10;            rv_storage.ad_org_id&#10;           FROM rv_storage&#10;          GROUP BY rv_storage.m_product_id, rv_storage.m_locator_id, rv_storage.ad_client_id, rv_storage.ad_org_id) strg ON ((p.m_product_id &#61; strg.m_product_id)))&#10;     JOIN m_locator l ON ((strg.m_locator_id &#61; l.m_locator_id)));</textarea>
+                            <textarea id="sql-script-codemirror" name="sql-script-codemirror" rows="" style="display: none;">SELECT strg.ad_client_id,&#10;    strg.ad_org_id,&#10;    p.m_product_id,&#10;    p.value,&#10;    p.name,&#10;    p.description,&#10;    p.upc,&#10;    p.sku,&#10;    p.c_uom_id,&#10;    p.m_product_category_id,&#10;    p.classification,&#10;    p.weight,&#10;    p.volume,&#10;    p.versionno,&#10;    p.guaranteedays,&#10;    p.guaranteedaysmin,&#10;    strg.sumqtyonhand,&#10;    strg.sumqtyavailable,&#10;    p.issold,&#10;    strg.sumqtyordered,&#10;    p.lbr_productcategory_id,&#10;    strg.sumqtyreserved,&#10;    l.m_locator_id,&#10;    l.m_warehouse_id,&#10;    p.cof_producttype_id,&#10;    p.cof_productclass_id,&#10;    p.cof_productgroup_id,&#10;    p.cof_grupofornecedor_id,&#10;    ((strg.sumqtyonhand - strg.sumqtyreserved) + strg.sumqtyordered) AS cof_provisaoestoque,&#10;        CASE&#10;            WHEN (((strg.sumqtyonhand - strg.sumqtyreserved) + strg.sumqtyordered) &lt; (0)::numeric) THEN &#39;N&#39;::text&#10;            ELSE &#39;P&#39;::text&#10;        END AS cof_tipoprovisaoestoque,&#10;    p.producttype,&#10;    p.cof_abc,&#10;    p.unitsperpallet,&#10;    p.cof_qtymincomercial,&#10;        CASE&#10;            WHEN ((strg.sumqtyonhand &#61; (0)::numeric) AND (strg.sumqtyreserved &#61; (0)::numeric) AND (strg.sumqtyordered &#61; (0)::numeric)) THEN &#39;Y&#39;::text&#10;            ELSE &#39;N&#39;::text&#10;        END AS cof_isqtdzerada,&#10;    p.isactive,&#10;    ((md5(((((strg.m_product_id || &#39;-&#39;::text) || strg.m_locator_id) || &#39;-&#39;::text) || strg.ad_org_id)))::uuid)::character varying AS rv_storage_per_product_uu&#10;   FROM ((m_product p&#10;     JOIN ( SELECT rv_storage.m_product_id,&#10;            rv_storage.m_locator_id,&#10;            sum(rv_storage.qtyonhand) AS sumqtyonhand,&#10;            sum(rv_storage.qtyavailable) AS sumqtyavailable,&#10;            sum(rv_storage.qtyordered) AS sumqtyordered,&#10;            sum(rv_storage.qtyreserved) AS sumqtyreserved,&#10;            rv_storage.ad_client_id,&#10;            rv_storage.ad_org_id&#10;           FROM rv_storage&#10;          GROUP BY rv_storage.m_product_id, rv_storage.m_locator_id, rv_storage.ad_client_id, rv_storage.ad_org_id) strg ON ((p.m_product_id &#61; strg.m_product_id)))&#10;     JOIN m_locator l ON ((strg.m_locator_id &#61; l.m_locator_id)));</textarea>
                             <div style="padding-top: 5px;"><hr></div>
                             <div class="box box-solid">
                                 <div class="box-header with-border">

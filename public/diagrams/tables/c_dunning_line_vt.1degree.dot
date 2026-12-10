@@ -168,6 +168,7 @@ digraph "oneDegreeRelationshipsDiagram" {
       <TR><TD PORT="voiceauthcode" COLSPAN="2" ALIGN="LEFT"><TABLE BORDER="0" CELLSPACING="0" ALIGN="LEFT"><TR ALIGN="LEFT"><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="15" HEIGHT="16"></TD><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="213" HEIGHT="16">voiceauthcode</TD></TR></TABLE></TD><TD PORT="voiceauthcode.type" ALIGN="LEFT">varchar[20]</TD></TR>
       <TR><TD PORT="writeoffamt" COLSPAN="2" ALIGN="LEFT"><TABLE BORDER="0" CELLSPACING="0" ALIGN="LEFT"><TR ALIGN="LEFT"><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="15" HEIGHT="16"></TD><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="213" HEIGHT="16">writeoffamt</TD></TR></TABLE></TD><TD PORT="writeoffamt.type" ALIGN="LEFT">numeric[0]</TD></TR>
       <TR><TD PORT="duedate" COLSPAN="2" ALIGN="LEFT"><TABLE BORDER="0" CELLSPACING="0" ALIGN="LEFT"><TR ALIGN="LEFT"><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="15" HEIGHT="16"></TD><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="213" HEIGHT="16">duedate</TD></TR></TABLE></TD><TD PORT="duedate.type" ALIGN="LEFT">timestamptz[35,6]</TD></TR>
+      <TR><TD PORT="lbr_docfiscal_id" COLSPAN="2" ALIGN="LEFT"><TABLE BORDER="0" CELLSPACING="0" ALIGN="LEFT"><TR ALIGN="LEFT"><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="15" HEIGHT="16"></TD><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="213" HEIGHT="16">lbr_docfiscal_id</TD></TR></TABLE></TD><TD PORT="lbr_docfiscal_id.type" ALIGN="LEFT">numeric[10]</TD></TR>
     </TABLE>>
     URL="../../tables/c_dunning_line_vt.html"
     target="_top"

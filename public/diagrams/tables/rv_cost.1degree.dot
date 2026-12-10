@@ -96,6 +96,7 @@ digraph "oneDegreeRelationshipsDiagram" {
       <TR><TD PORT="c_acctschema_ad_org_id" COLSPAN="2" ALIGN="LEFT"><TABLE BORDER="0" CELLSPACING="0" ALIGN="LEFT"><TR ALIGN="LEFT"><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="15" HEIGHT="16"></TD><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="228" HEIGHT="16">c_acctschema_ad_org_id</TD></TR></TABLE></TD><TD PORT="c_acctschema_ad_org_id.type" ALIGN="LEFT">numeric[10]</TD></TR>
       <TR><TD PORT="c_acctschema_description" COLSPAN="2" ALIGN="LEFT"><TABLE BORDER="0" CELLSPACING="0" ALIGN="LEFT"><TR ALIGN="LEFT"><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="15" HEIGHT="16"></TD><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="228" HEIGHT="16">c_acctschema_description</TD></TR></TABLE></TD><TD PORT="c_acctschema_description.type" ALIGN="LEFT">varchar[255]</TD></TR>
       <TR><TD PORT="c_acctschema_name" COLSPAN="2" ALIGN="LEFT"><TABLE BORDER="0" CELLSPACING="0" ALIGN="LEFT"><TR ALIGN="LEFT"><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="15" HEIGHT="16"></TD><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="228" HEIGHT="16">c_acctschema_name</TD></TR></TABLE></TD><TD PORT="c_acctschema_name.type" ALIGN="LEFT">varchar[60]</TD></TR>
+      <TR><TD PORT="rv_cost_uu" COLSPAN="2" ALIGN="LEFT"><TABLE BORDER="0" CELLSPACING="0" ALIGN="LEFT"><TR ALIGN="LEFT"><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="15" HEIGHT="16"></TD><TD ALIGN="LEFT" FIXEDSIZE="TRUE" WIDTH="228" HEIGHT="16">rv_cost_uu</TD></TR></TABLE></TD><TD PORT="rv_cost_uu.type" ALIGN="LEFT">varchar[36]</TD></TR>
     </TABLE>>
     URL="../../tables/rv_cost.html"
     target="_top"
