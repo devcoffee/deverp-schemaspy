@@ -15056,8 +15056,8 @@
             <parent catalog="brerp-12" column="b_topic_id" foreignKey="btopic_boffer" implied="false" onDeleteCascade="false" schema="adempiere" table="b_topic"/>
          </column>
          <column autoUpdated="false" defaultValue="null" digits="0" id="10" name="ad_user_id" nullable="false" remarks="" size="10" type="numeric" typeCode="2">
-            <parent catalog="brerp-12" column="ad_user_id" foreignKey="bseller_boffer" implied="false" onDeleteCascade="false" schema="adempiere" table="b_seller"/>
             <parent catalog="brerp-12" column="ad_user_id" foreignKey="aduser_boffer" implied="false" onDeleteCascade="false" schema="adempiere" table="ad_user"/>
+            <parent catalog="brerp-12" column="ad_user_id" foreignKey="bseller_boffer" implied="false" onDeleteCascade="false" schema="adempiere" table="b_seller"/>
          </column>
          <column autoUpdated="false" defaultValue="'Y'::bpchar" digits="0" id="11" name="iswillingtocommit" nullable="false" remarks="" size="1" type="bpchar" typeCode="1"/>
          <column autoUpdated="false" defaultValue="null" digits="0" id="12" name="b_sellerfunds_id" nullable="false" remarks="" size="10" type="numeric" typeCode="2">
@@ -15116,8 +15116,8 @@
          <column autoUpdated="false" defaultValue="now()" digits="6" id="6" name="updated" nullable="false" remarks="" size="29" type="timestamp" typeCode="93"/>
          <column autoUpdated="false" defaultValue="null" digits="0" id="7" name="updatedby" nullable="false" remarks="" size="10" type="numeric" typeCode="2"/>
          <column autoUpdated="false" defaultValue="null" digits="0" id="8" name="ad_user_id" nullable="false" remarks="" size="10" type="numeric" typeCode="2">
-            <parent catalog="brerp-12" column="ad_user_id" foreignKey="bseller_bsellerfunds" implied="false" onDeleteCascade="false" schema="adempiere" table="b_seller"/>
             <parent catalog="brerp-12" column="ad_user_id" foreignKey="aduser_bsellerfunds" implied="false" onDeleteCascade="false" schema="adempiere" table="ad_user"/>
+            <parent catalog="brerp-12" column="ad_user_id" foreignKey="bseller_bsellerfunds" implied="false" onDeleteCascade="false" schema="adempiere" table="b_seller"/>
          </column>
          <column autoUpdated="false" defaultValue="null" digits="0" id="9" name="c_order_id" nullable="true" remarks="" size="10" type="numeric" typeCode="2">
             <parent catalog="brerp-12" column="c_order_id" foreignKey="corder_bsellerfunds" implied="false" onDeleteCascade="false" schema="adempiere" table="c_order"/>
@@ -38613,6 +38613,7 @@
          <column autoUpdated="false" defaultValue="null" digits="0" id="10" name="updatedby" nullable="false" remarks="" size="10" type="numeric" typeCode="2">
             <parent catalog="brerp-12" column="ad_user_id" foreignKey="updatedby_cofconfiguracaociap" implied="false" onDeleteCascade="false" schema="adempiere" table="ad_user"/>
          </column>
+         <column autoUpdated="false" defaultValue="'N'::bpchar" digits="0" id="11" name="cof_consideratributado" nullable="false" remarks="" size="1" type="bpchar" typeCode="1"/>
          <primaryKey column="cof_configuracaociap_id" sequenceNumberInPK="1"/>
          <index name="cof_configuracaociap_key" unique="true">
             <column ascending="true" name="cof_configuracaociap_id"/>
@@ -38625,6 +38626,7 @@
          <index name="cof_configuracaociap_uu_idx" unique="true">
             <column ascending="true" name="cof_configuracaociap_uu"/>
          </index>
+         <checkConstraint constraint="((cof_consideratributado = ANY (ARRAY['Y'::bpchar, 'N'::bpchar])))" name="cof_configuracaociap_cof_consideratributado_check"/>
          <checkConstraint constraint="((isactive = ANY (ARRAY['Y'::bpchar, 'N'::bpchar])))" name="cof_configuracaociap_isactive_check"/>
       </table>
       <table catalog="brerp-12" name="cof_configuracaoestoquefiscal" remarks="" schema="adempiere" type="TABLE">
@@ -38881,6 +38883,7 @@
             <child catalog="brerp-12" column="cof_contract_id" foreignKey="cofcontract_copportunity" implied="false" onDeleteCascade="false" schema="adempiere" table="c_opportunity"/>
             <child catalog="brerp-12" column="cof_contract_id" foreignKey="cofcontract_corder" implied="false" onDeleteCascade="false" schema="adempiere" table="c_order"/>
             <child catalog="brerp-12" column="cof_contractoriginal_id" foreignKey="cofcontractoriginal_cofcontrac" implied="false" onDeleteCascade="false" schema="adempiere" table="cof_contract"/>
+            <child catalog="brerp-12" column="cof_contratomodelo_id" foreignKey="cofcontratomodelo_cofcontract" implied="false" onDeleteCascade="false" schema="adempiere" table="cof_contract"/>
             <child catalog="brerp-12" column="cof_contract_id" foreignKey="cofcontract_cofcontractpartici" implied="false" onDeleteCascade="false" schema="adempiere" table="cof_contractparticipantes"/>
             <child catalog="brerp-12" column="cof_contract_id" foreignKey="cofcontract_cofproducts" implied="false" onDeleteCascade="false" schema="adempiere" table="cof_products"/>
             <child catalog="brerp-12" column="cof_contract_id" foreignKey="cofcontract_cofschedule" implied="false" onDeleteCascade="false" schema="adempiere" table="cof_schedule"/>
@@ -38975,6 +38978,10 @@
          <column autoUpdated="false" defaultValue="NULL::numeric" digits="0" id="56" name="cof_m_shipregion_id" nullable="true" remarks="" size="10" type="numeric" typeCode="2">
             <parent catalog="brerp-12" column="cof_m_shipregion_id" foreignKey="cofmshipregion_cofcontract" implied="false" onDeleteCascade="false" schema="adempiere" table="cof_m_shipregion"/>
          </column>
+         <column autoUpdated="false" defaultValue="'N'::bpchar" digits="0" id="57" name="cof_ismodelo" nullable="false" remarks="" size="1" type="bpchar" typeCode="1"/>
+         <column autoUpdated="false" defaultValue="NULL::numeric" digits="0" id="58" name="cof_contratomodelo_id" nullable="true" remarks="" size="10" type="numeric" typeCode="2">
+            <parent catalog="brerp-12" column="cof_contract_id" foreignKey="cofcontratomodelo_cofcontract" implied="false" onDeleteCascade="false" schema="adempiere" table="cof_contract"/>
+         </column>
          <primaryKey column="cof_contract_id" sequenceNumberInPK="1"/>
          <index name="cof_contract_key" unique="true">
             <column ascending="true" name="cof_contract_id"/>
@@ -38984,6 +38991,7 @@
          </index>
          <checkConstraint constraint="((cof_aditivocontrato = ANY (ARRAY['Y'::bpchar, 'N'::bpchar])))" name="cof_contract_cof_aditivocontrato_check"/>
          <checkConstraint constraint="((cof_isblocked = ANY (ARRAY['Y'::bpchar, 'N'::bpchar])))" name="cof_contract_cof_isblocked_check"/>
+         <checkConstraint constraint="((cof_ismodelo = ANY (ARRAY['Y'::bpchar, 'N'::bpchar])))" name="cof_contract_cof_ismodelo_check"/>
          <checkConstraint constraint="((isactive = ANY (ARRAY['Y'::bpchar, 'N'::bpchar])))" name="cof_contract_isactive_check"/>
          <checkConstraint constraint="((processed = ANY (ARRAY['Y'::bpchar, 'N'::bpchar])))" name="cof_contract_processed_check"/>
       </table>
@@ -45914,6 +45922,9 @@
             <parent catalog="brerp-12" column="a_asset_id" foreignKey="aasset_cofproducts" implied="false" onDeleteCascade="false" schema="adempiere" table="a_asset"/>
          </column>
          <column autoUpdated="false" defaultValue="'0'::numeric" digits="0" id="21" name="pricelist" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="NULL::character varying" digits="0" id="22" name="cof_naturezacobranca" nullable="true" remarks="" size="1" type="varchar" typeCode="12"/>
+         <column autoUpdated="false" defaultValue="null" digits="6" id="23" name="validfrom" nullable="true" remarks="" size="29" type="timestamp" typeCode="93"/>
+         <column autoUpdated="false" defaultValue="null" digits="6" id="24" name="validto" nullable="true" remarks="" size="29" type="timestamp" typeCode="93"/>
          <primaryKey column="cof_products_id" sequenceNumberInPK="1"/>
          <index name="cof_products_key" unique="true">
             <column ascending="true" name="cof_products_id"/>
@@ -64312,6 +64323,7 @@
          <column autoUpdated="false" defaultValue="NULL::character varying" digits="0" id="141" name="lbr_nprocsuframa" nullable="true" remarks="" size="12" type="varchar" typeCode="12"/>
          <column autoUpdated="false" defaultValue="'N'::bpchar" digits="0" id="142" name="cof_isexigecontrolelote" nullable="false" remarks="" size="1" type="bpchar" typeCode="1"/>
          <column autoUpdated="false" defaultValue="NULL::character varying" digits="0" id="143" name="cof_codigotributacaomunicipalambnacional" nullable="true" remarks="" size="3" type="varchar" typeCode="12"/>
+         <column autoUpdated="false" defaultValue="NULL::character varying" digits="0" id="144" name="cof_naturezacobranca" nullable="true" remarks="" size="1" type="varchar" typeCode="12"/>
          <primaryKey column="m_product_id" sequenceNumberInPK="1"/>
          <index name="m_product_pkey" unique="true">
             <column ascending="true" name="m_product_id"/>
