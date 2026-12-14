@@ -338,6 +338,7 @@ c_payselection
 hr_employee
 hr_period
 hr_process
+cte_eventocte
 cof_pp_centrotrabalho
 cof_pp_recursos
 cof_c_taxdetermination_hdr
@@ -516,7 +517,6 @@ cof_motdeson
 cof_nve
 cof_r_survey_answer
 cof_tratamentopedido
-cte_eventocte
 gl_fund
 k_categoryvalue
 lbr_docfiscal_transp_vol

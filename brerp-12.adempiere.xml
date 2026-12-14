@@ -4164,7 +4164,7 @@
          </index>
          <checkConstraint constraint="((isactive = ANY (ARRAY['Y'::bpchar, 'N'::bpchar])))" name="ad_error_isactive_check"/>
       </table>
-      <table catalog="brerp-12" name="ad_field" numRows="35683" remarks="" schema="adempiere" type="TABLE">
+      <table catalog="brerp-12" name="ad_field" numRows="36228" remarks="" schema="adempiere" type="TABLE">
          <column autoUpdated="false" defaultValue="null" digits="0" id="0" name="ad_field_id" nullable="false" remarks="" size="10" type="numeric" typeCode="2">
             <child catalog="brerp-12" column="ad_field_id" foreignKey="ad_fieldtrl" implied="false" onDeleteCascade="true" schema="adempiere" table="ad_field_trl"/>
             <child catalog="brerp-12" column="ad_field_id" foreignKey="adfield_adfieldsuggestion" implied="false" onDeleteCascade="false" schema="adempiere" table="ad_fieldsuggestion"/>
@@ -6763,6 +6763,7 @@
          <column autoUpdated="false" defaultValue="NULL::character varying" digits="0" id="66" name="cte_rntrc" nullable="true" remarks="" size="8" type="varchar" typeCode="12"/>
          <column autoUpdated="false" defaultValue="'N'::bpchar" digits="0" id="67" name="cof_isinformarimprestadornfse" nullable="false" remarks="" size="1" type="bpchar" typeCode="1"/>
          <column autoUpdated="false" defaultValue="'N'::bpchar" digits="0" id="68" name="cof_iscontribexclibscbs" nullable="false" remarks="" size="1" type="bpchar" typeCode="1"/>
+         <column autoUpdated="false" defaultValue="NULL::bpchar" digits="0" id="69" name="cof_tpregimeibscbs" nullable="true" remarks="" size="1" type="bpchar" typeCode="1"/>
          <primaryKey column="ad_org_id" sequenceNumberInPK="1"/>
          <index name="ad_orginfo_pkey" unique="true">
             <column ascending="true" name="ad_org_id"/>
@@ -8727,7 +8728,7 @@
          </index>
          <checkConstraint constraint="((isdependententities = ANY (ARRAY['Y'::bpchar, 'N'::bpchar])))" name="ad_record_access_isdependententities_check"/>
       </table>
-      <table catalog="brerp-12" name="ad_ref_list" numRows="4758" remarks="" schema="adempiere" type="TABLE">
+      <table catalog="brerp-12" name="ad_ref_list" numRows="5594" remarks="" schema="adempiere" type="TABLE">
          <column autoUpdated="false" defaultValue="null" digits="0" id="0" name="ad_ref_list_id" nullable="false" remarks="" size="10" type="numeric" typeCode="2">
             <child catalog="brerp-12" column="ad_ref_list_id" foreignKey="adreflist_addocumentactionacce" implied="false" onDeleteCascade="false" schema="adempiere" table="ad_document_action_access"/>
             <child catalog="brerp-12" column="ad_ref_list_id" foreignKey="ad_reflisttrl" implied="false" onDeleteCascade="true" schema="adempiere" table="ad_ref_list_trl"/>
@@ -15056,8 +15057,8 @@
             <parent catalog="brerp-12" column="b_topic_id" foreignKey="btopic_boffer" implied="false" onDeleteCascade="false" schema="adempiere" table="b_topic"/>
          </column>
          <column autoUpdated="false" defaultValue="null" digits="0" id="10" name="ad_user_id" nullable="false" remarks="" size="10" type="numeric" typeCode="2">
-            <parent catalog="brerp-12" column="ad_user_id" foreignKey="aduser_boffer" implied="false" onDeleteCascade="false" schema="adempiere" table="ad_user"/>
             <parent catalog="brerp-12" column="ad_user_id" foreignKey="bseller_boffer" implied="false" onDeleteCascade="false" schema="adempiere" table="b_seller"/>
+            <parent catalog="brerp-12" column="ad_user_id" foreignKey="aduser_boffer" implied="false" onDeleteCascade="false" schema="adempiere" table="ad_user"/>
          </column>
          <column autoUpdated="false" defaultValue="'Y'::bpchar" digits="0" id="11" name="iswillingtocommit" nullable="false" remarks="" size="1" type="bpchar" typeCode="1"/>
          <column autoUpdated="false" defaultValue="null" digits="0" id="12" name="b_sellerfunds_id" nullable="false" remarks="" size="10" type="numeric" typeCode="2">
@@ -15116,8 +15117,8 @@
          <column autoUpdated="false" defaultValue="now()" digits="6" id="6" name="updated" nullable="false" remarks="" size="29" type="timestamp" typeCode="93"/>
          <column autoUpdated="false" defaultValue="null" digits="0" id="7" name="updatedby" nullable="false" remarks="" size="10" type="numeric" typeCode="2"/>
          <column autoUpdated="false" defaultValue="null" digits="0" id="8" name="ad_user_id" nullable="false" remarks="" size="10" type="numeric" typeCode="2">
-            <parent catalog="brerp-12" column="ad_user_id" foreignKey="aduser_bsellerfunds" implied="false" onDeleteCascade="false" schema="adempiere" table="ad_user"/>
             <parent catalog="brerp-12" column="ad_user_id" foreignKey="bseller_bsellerfunds" implied="false" onDeleteCascade="false" schema="adempiere" table="b_seller"/>
+            <parent catalog="brerp-12" column="ad_user_id" foreignKey="aduser_bsellerfunds" implied="false" onDeleteCascade="false" schema="adempiere" table="ad_user"/>
          </column>
          <column autoUpdated="false" defaultValue="null" digits="0" id="9" name="c_order_id" nullable="true" remarks="" size="10" type="numeric" typeCode="2">
             <parent catalog="brerp-12" column="c_order_id" foreignKey="corder_bsellerfunds" implied="false" onDeleteCascade="false" schema="adempiere" table="c_order"/>
@@ -21673,6 +21674,7 @@
             <child catalog="brerp-12" column="c_invoice_id" foreignKey="cinvoice_cofrps" implied="false" onDeleteCascade="false" schema="adempiere" table="cof_rps"/>
             <child catalog="brerp-12" column="c_invoice_id" foreignKey="cinvoice_coftitulo" implied="false" onDeleteCascade="false" schema="adempiere" table="cof_titulo"/>
             <child catalog="brerp-12" column="c_invoice_id" foreignKey="cinvoice_ctecte" implied="false" onDeleteCascade="false" schema="adempiere" table="cte_cte"/>
+            <child catalog="brerp-12" column="c_invoice_id" foreignKey="cinvoice_cteeventocte" implied="false" onDeleteCascade="false" schema="adempiere" table="cte_eventocte"/>
             <child catalog="brerp-12" column="c_invoice_id" foreignKey="cinvoice_cteinfo" implied="false" onDeleteCascade="false" schema="adempiere" table="cte_info"/>
             <child catalog="brerp-12" column="c_invoice_id" foreignKey="cinvoice_ddorder" implied="false" onDeleteCascade="false" schema="adempiere" table="dd_order"/>
             <child catalog="brerp-12" column="c_invoice_id" foreignKey="cinvoice_ibankstatement" implied="false" onDeleteCascade="false" schema="adempiere" table="i_bankstatement"/>
@@ -23686,6 +23688,7 @@
             <child catalog="brerp-12" column="c_invoicepayschedule_id" foreignKey="cinvoicepayschedule_cofconcili" implied="false" onDeleteCascade="false" schema="adempiere" table="cof_conciliacaocartao"/>
             <child catalog="brerp-12" column="c_invoicepayschedule_id" foreignKey="cinvoicepayschedule_coftitulo" implied="false" onDeleteCascade="false" schema="adempiere" table="cof_titulo"/>
             <child catalog="brerp-12" column="c_invoicepayschedule_id" foreignKey="cinvoicepayschedule_ctecobrdup" implied="false" onDeleteCascade="false" schema="adempiere" table="cte_cobr_dup"/>
+            <child catalog="brerp-12" column="c_invoicepayschedule_id" foreignKey="cinvoicepayschedule_cteeventocte" implied="false" onDeleteCascade="false" schema="adempiere" table="cte_eventocte"/>
          </column>
          <column autoUpdated="false" defaultValue="null" digits="0" id="1" name="ad_client_id" nullable="false" remarks="" size="10" type="numeric" typeCode="2"/>
          <column autoUpdated="false" defaultValue="null" digits="0" id="2" name="ad_org_id" nullable="false" remarks="" size="10" type="numeric" typeCode="2"/>
@@ -50953,6 +50956,34 @@
          </index>
          <checkConstraint constraint="((isactive = ANY (ARRAY['Y'::bpchar, 'N'::bpchar])))" name="cte_cobr_dup_isactive_check"/>
       </table>
+      <table catalog="brerp-12" name="cte_credpresinvoice_v" numRows="0" remarks="" schema="adempiere" type="VIEW" viewSql=" SELECT&#10;        CASE&#10;            WHEN (x.c_invoicepayschedule_id IS NULL) THEN (('2'::text || x.c_invoice_id))::numeric&#10;            ELSE (('1'::text || x.c_invoicepayschedule_id))::numeric&#10;        END AS cte_credpresinvoice_v_id,&#10;    x.ad_client_id,&#10;    x.ad_org_id,&#10;    x.isactive,&#10;    x.created,&#10;    x.createdby,&#10;    x.updated,&#10;    x.updatedby,&#10;    x.c_invoice_id,&#10;    x.c_invoicepayschedule_id,&#10;    x.documentno,&#10;    x.c_bpartner_id,&#10;    x.issotrx,&#10;    x.dateinvoiced,&#10;    x.c_doctypetarget_id,&#10;    x.lbr_docfiscal_id,&#10;    x.cte_cte_id,&#10;    x.cof_payscheduleno,&#10;    x.duedate,&#10;    x.c_currency_id,&#10;    x.dueamt,&#10;    (x.dueamt - x.openamt) AS paidamt,&#10;    x.openamt,&#10;        CASE&#10;            WHEN (x.openamt = (0)::numeric) THEN 'Y'::text&#10;            ELSE 'N'::text&#10;        END AS ispaid,&#10;        CASE&#10;            WHEN (ap.qtd &gt; 0) THEN 'Y'::text&#10;            ELSE 'N'::text&#10;        END AS cte_iseventovinculado,&#10;    COALESCE(ap.base, (0)::numeric) AS cte_vbccredpres&#10;   FROM (( SELECT i.c_invoice_id,&#10;            ips.c_invoicepayschedule_id,&#10;            i.ad_client_id,&#10;            i.ad_org_id,&#10;            i.isactive,&#10;            i.created,&#10;            i.createdby,&#10;            i.updated,&#10;            i.updatedby,&#10;            i.documentno,&#10;            i.c_bpartner_id,&#10;            i.issotrx,&#10;            i.dateinvoiced,&#10;            i.c_doctypetarget_id,&#10;            i.lbr_docfiscal_id,&#10;            i.c_currency_id,&#10;            c.cte_cte_id,&#10;            ips.cof_payscheduleno,&#10;            COALESCE(ips.duedate, i.dateinvoiced) AS duedate,&#10;            COALESCE(ips.dueamt, i.grandtotal) AS dueamt,&#10;            GREATEST(invoiceopen(i.c_invoice_id, COALESCE(ips.c_invoicepayschedule_id, (0)::numeric)), (0)::numeric) AS openamt&#10;           FROM (((c_invoice i&#10;             JOIN c_bpartner bp ON ((bp.c_bpartner_id = i.c_bpartner_id)))&#10;             JOIN LATERAL ( SELECT max(ct.cte_cte_id) AS cte_cte_id&#10;                   FROM cte_cte ct&#10;                  WHERE ((ct.c_invoice_id = i.c_invoice_id) AND (ct.issotrx = i.issotrx) AND (ct.isactive = 'Y'::bpchar) AND ((ct.cte_status)::text = '100'::text))) c ON ((c.cte_cte_id IS NOT NULL)))&#10;             LEFT JOIN c_invoicepayschedule ips ON (((ips.c_invoice_id = i.c_invoice_id) AND (i.ispayschedulevalid = 'Y'::bpchar) AND (ips.isvalid = 'Y'::bpchar) AND (ips.isactive = 'Y'::bpchar))))&#10;          WHERE ((i.docstatus = ANY (ARRAY['CO'::bpchar, 'CL'::bpchar])) AND ((i.lbr_nfmodel)::text = '57'::text) AND ((bp.cof_taxregimecode = '4'::bpchar) OR ((bp.lbr_bptypebr)::text = 'PF'::text)))) x&#10;     LEFT JOIN LATERAL ( SELECT count(*) AS qtd,&#10;            sum(e.cte_vbccredpres) AS base&#10;           FROM cte_eventocte e&#10;          WHERE ((e.c_invoice_id = x.c_invoice_id) AND (COALESCE(e.c_invoicepayschedule_id, (0)::numeric) = COALESCE(x.c_invoicepayschedule_id, (0)::numeric)) AND ((e.eventtype)::text = 'APRCRP'::text) AND (e.isactive = 'Y'::bpchar) AND (NOT (EXISTS ( SELECT 1&#10;                   FROM cte_eventocte est&#10;                  WHERE ((est.cte_eventoref_id = e.cte_eventocte_id) AND ((est.eventtype)::text = 'ESTCRP'::text) AND ((est.cte_status)::text = '135'::text) AND (est.isactive = 'Y'::bpchar))))))) ap ON (true))&#10;  WHERE (x.openamt &lt; x.dueamt);">
+         <column autoUpdated="false" defaultValue="null" digits="0" id="0" name="cte_credpresinvoice_v_id" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="1" name="ad_client_id" nullable="true" remarks="" size="10" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="2" name="ad_org_id" nullable="true" remarks="" size="10" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="3" name="isactive" nullable="true" remarks="" size="1" type="bpchar" typeCode="1"/>
+         <column autoUpdated="false" defaultValue="null" digits="6" id="4" name="created" nullable="true" remarks="" size="29" type="timestamp" typeCode="93"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="5" name="createdby" nullable="true" remarks="" size="10" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="null" digits="6" id="6" name="updated" nullable="true" remarks="" size="29" type="timestamp" typeCode="93"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="7" name="updatedby" nullable="true" remarks="" size="10" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="8" name="c_invoice_id" nullable="true" remarks="" size="10" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="9" name="c_invoicepayschedule_id" nullable="true" remarks="" size="10" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="10" name="documentno" nullable="true" remarks="" size="30" type="varchar" typeCode="12"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="11" name="c_bpartner_id" nullable="true" remarks="" size="10" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="12" name="issotrx" nullable="true" remarks="" size="1" type="bpchar" typeCode="1"/>
+         <column autoUpdated="false" defaultValue="null" digits="6" id="13" name="dateinvoiced" nullable="true" remarks="" size="29" type="timestamp" typeCode="93"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="14" name="c_doctypetarget_id" nullable="true" remarks="" size="10" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="15" name="lbr_docfiscal_id" nullable="true" remarks="" size="10" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="16" name="cte_cte_id" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="17" name="cof_payscheduleno" nullable="true" remarks="" size="20" type="varchar" typeCode="12"/>
+         <column autoUpdated="false" defaultValue="null" digits="6" id="18" name="duedate" nullable="true" remarks="" size="29" type="timestamp" typeCode="93"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="19" name="c_currency_id" nullable="true" remarks="" size="10" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="20" name="dueamt" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="21" name="paidamt" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="22" name="openamt" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="23" name="ispaid" nullable="true" remarks="" size="2147483647" type="text" typeCode="12"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="24" name="cte_iseventovinculado" nullable="true" remarks="" size="2147483647" type="text" typeCode="12"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="25" name="cte_vbccredpres" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
+      </table>
       <table catalog="brerp-12" name="cte_cte" remarks="" schema="adempiere" type="TABLE">
          <column autoUpdated="false" defaultValue="null" digits="0" id="0" name="cte_cte_id" nullable="false" remarks="" size="10" type="numeric" typeCode="2">
             <child catalog="brerp-12" column="cte_cte_id" foreignKey="ctecte_cofctaxdeterminationline" implied="false" onDeleteCascade="true" schema="adempiere" table="cof_c_taxdetermination_line"/>
@@ -50967,6 +50998,7 @@
             <child catalog="brerp-12" column="cte_cte_id" foreignKey="ctecte_cteinfdocinfnf" implied="false" onDeleteCascade="true" schema="adempiere" table="cte_infdoc_infnf"/>
             <child catalog="brerp-12" column="cte_cte_id" foreignKey="ctecte_cteinfdocinfnfe" implied="false" onDeleteCascade="true" schema="adempiere" table="cte_infdoc_infnfe"/>
             <child catalog="brerp-12" column="cte_cte_id" foreignKey="ctecte_cteinfdocinfoutros" implied="false" onDeleteCascade="true" schema="adempiere" table="cte_infdoc_infoutros"/>
+            <child catalog="brerp-12" column="cte_multajuros_cte_id" foreignKey="ctemultajuroscte_cteinfo" implied="false" onDeleteCascade="false" schema="adempiere" table="cte_info"/>
             <child catalog="brerp-12" column="cte_cte_id" foreignKey="ctecte_cterodoocc" implied="false" onDeleteCascade="true" schema="adempiere" table="cte_rodo_occ"/>
             <child catalog="brerp-12" column="cte_cte_id" foreignKey="ctecte_ctevprestcomp" implied="false" onDeleteCascade="true" schema="adempiere" table="cte_vprest_comp"/>
          </column>
@@ -51390,6 +51422,10 @@
          <column autoUpdated="false" defaultValue="'0'::numeric" digits="0" id="334" name="cte_ibsmun_pdevtrib" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
          <column autoUpdated="false" defaultValue="NULL::bpchar" digits="0" id="335" name="lbr_tpalczfmcbs" nullable="true" remarks="" size="1" type="bpchar" typeCode="1"/>
          <column autoUpdated="false" defaultValue="NULL::character varying" digits="0" id="336" name="isufemit" nullable="true" remarks="" size="30" type="varchar" typeCode="12"/>
+         <column autoUpdated="false" defaultValue="'0'::numeric" digits="0" id="337" name="cte_vprest_vtprestliq" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="NULL::character varying" digits="0" id="338" name="cte_multajuros_chcteref" nullable="true" remarks="" size="44" type="varchar" typeCode="12"/>
+         <column autoUpdated="false" defaultValue="NULL::bpchar" digits="0" id="339" name="cte_ide_tppagant" nullable="true" remarks="" size="1" type="bpchar" typeCode="1"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="340" name="cte_icms_vicmsprevisto" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
          <primaryKey column="cte_cte_id" sequenceNumberInPK="1"/>
          <index name="cte_cte_key" unique="true">
             <column ascending="true" name="cte_cte_id"/>
@@ -51510,6 +51546,7 @@
       </table>
       <table catalog="brerp-12" name="cte_eventocte" remarks="" schema="adempiere" type="TABLE">
          <column autoUpdated="false" defaultValue="null" digits="0" id="0" name="cte_eventocte_id" nullable="false" remarks="" size="10" type="numeric" typeCode="2">
+            <child catalog="brerp-12" column="cte_eventoref_id" foreignKey="cteeventoref_cteeventocte" implied="false" onDeleteCascade="false" schema="adempiere" table="cte_eventocte"/>
             <child catalog="brerp-12" column="cte_eventocte_id" foreignKey="cteeventocte_cteinfcorrecao" implied="false" onDeleteCascade="false" schema="adempiere" table="cte_infcorrecao"/>
          </column>
          <column autoUpdated="false" defaultValue="NULL::character varying" digits="0" id="1" name="cte_eventocte_uu" nullable="true" remarks="" size="36" type="varchar" typeCode="12"/>
@@ -51534,6 +51571,22 @@
          <column autoUpdated="false" defaultValue="NULL::bpchar" digits="0" id="18" name="processed" nullable="true" remarks="" size="1" type="bpchar" typeCode="1"/>
          <column autoUpdated="false" defaultValue="NULL::bpchar" digits="0" id="19" name="processing" nullable="true" remarks="" size="1" type="bpchar" typeCode="1"/>
          <column autoUpdated="false" defaultValue="NULL::character varying" digits="0" id="20" name="cte_nprot" nullable="true" remarks="" size="255" type="varchar" typeCode="12"/>
+         <column autoUpdated="false" defaultValue="NULL::numeric" digits="0" id="21" name="c_invoice_id" nullable="true" remarks="" size="10" type="numeric" typeCode="2">
+            <parent catalog="brerp-12" column="c_invoice_id" foreignKey="cinvoice_cteeventocte" implied="false" onDeleteCascade="false" schema="adempiere" table="c_invoice"/>
+         </column>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="22" name="c_invoicepayschedule_id" nullable="true" remarks="" size="10" type="numeric" typeCode="2">
+            <parent catalog="brerp-12" column="c_invoicepayschedule_id" foreignKey="cinvoicepayschedule_cteeventocte" implied="false" onDeleteCascade="false" schema="adempiere" table="c_invoicepayschedule"/>
+         </column>
+         <column autoUpdated="false" defaultValue="NULL::character varying" digits="0" id="23" name="cte_ccredpres" nullable="true" remarks="" size="2" type="varchar" typeCode="12"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="24" name="cte_vbccredpres" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="25" name="cte_ibs_pcredpres" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="26" name="cte_ibs_vcredpres" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="27" name="cte_cbs_pcredpres" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="null" digits="0" id="28" name="cte_cbs_vcredpres" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="'N'::bpchar" digits="0" id="29" name="cte_isdeclarapagamento" nullable="false" remarks="" size="1" type="bpchar" typeCode="1"/>
+         <column autoUpdated="false" defaultValue="NULL::numeric" digits="0" id="30" name="cte_eventoref_id" nullable="true" remarks="" size="10" type="numeric" typeCode="2">
+            <parent catalog="brerp-12" column="cte_eventocte_id" foreignKey="cteeventoref_cteeventocte" implied="false" onDeleteCascade="false" schema="adempiere" table="cte_eventocte"/>
+         </column>
          <primaryKey column="cte_eventocte_id" sequenceNumberInPK="1"/>
          <index name="cte_eventocte_key" unique="true">
             <column ascending="true" name="cte_eventocte_id"/>
@@ -51541,6 +51594,7 @@
          <index name="cte_eventocte_uu_idx" unique="true">
             <column ascending="true" name="cte_eventocte_uu"/>
          </index>
+         <checkConstraint constraint="((cte_isdeclarapagamento = ANY (ARRAY['Y'::bpchar, 'N'::bpchar])))" name="cte_eventocte_cte_isdeclarapagamento_check"/>
          <checkConstraint constraint="((isactive = ANY (ARRAY['Y'::bpchar, 'N'::bpchar])))" name="cte_eventocte_isactive_check"/>
          <checkConstraint constraint="((processed = ANY (ARRAY['Y'::bpchar, 'N'::bpchar])))" name="cte_eventocte_processed_check"/>
       </table>
@@ -51760,6 +51814,9 @@
          </column>
          <column autoUpdated="false" defaultValue="NULL::numeric" digits="0" id="23" name="cof_municipiotermino_id" nullable="true" remarks="" size="10" type="numeric" typeCode="2">
             <parent catalog="brerp-12" column="c_city_id" foreignKey="cofmunicipiotermino_cteinfo" implied="false" onDeleteCascade="false" schema="adempiere" table="c_city"/>
+         </column>
+         <column autoUpdated="false" defaultValue="NULL::numeric" digits="0" id="24" name="cte_multajuros_cte_id" nullable="true" remarks="" size="10" type="numeric" typeCode="2">
+            <parent catalog="brerp-12" column="cte_cte_id" foreignKey="ctemultajuroscte_cteinfo" implied="false" onDeleteCascade="false" schema="adempiere" table="cte_cte"/>
          </column>
          <primaryKey column="cte_info_id" sequenceNumberInPK="1"/>
          <index name="cte_info_key" unique="true">
@@ -57377,6 +57434,7 @@
          <column autoUpdated="false" defaultValue="null" digits="0" id="305" name="total_mono_vibsmonoret" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
          <column autoUpdated="false" defaultValue="null" digits="0" id="306" name="total_mono_vibsmonoreten" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
          <column autoUpdated="false" defaultValue="'0'::numeric" digits="0" id="307" name="lbr_vprodliqtot" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="NULL::bpchar" digits="0" id="308" name="emit_tpregimeibscbs" nullable="true" remarks="" size="1" type="bpchar" typeCode="1"/>
          <primaryKey column="lbr_docfiscal_id" sequenceNumberInPK="1"/>
          <index name="lbr_docfiscal_key" unique="true">
             <column ascending="true" name="lbr_docfiscal_id"/>
@@ -57965,6 +58023,7 @@
          <column autoUpdated="false" defaultValue="null" digits="0" id="338" name="imposto_icms_vfcpefet" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
          <column autoUpdated="false" defaultValue="null" digits="0" id="339" name="imposto_icms_vfcpdif" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
          <column autoUpdated="false" defaultValue="'0'::numeric" digits="0" id="340" name="imposto_icms_pfcpdif" nullable="true" remarks="" size="0" type="numeric" typeCode="2"/>
+         <column autoUpdated="false" defaultValue="NULL::character varying" digits="0" id="341" name="det_prod_cativsn" nullable="true" remarks="" size="2" type="varchar" typeCode="12"/>
          <primaryKey column="lbr_docfiscal_line_id" sequenceNumberInPK="1"/>
          <index name="lbr_docfiscal_line_key" unique="true">
             <column ascending="true" name="lbr_docfiscal_line_id"/>
@@ -64324,6 +64383,7 @@
          <column autoUpdated="false" defaultValue="'N'::bpchar" digits="0" id="142" name="cof_isexigecontrolelote" nullable="false" remarks="" size="1" type="bpchar" typeCode="1"/>
          <column autoUpdated="false" defaultValue="NULL::character varying" digits="0" id="143" name="cof_codigotributacaomunicipalambnacional" nullable="true" remarks="" size="3" type="varchar" typeCode="12"/>
          <column autoUpdated="false" defaultValue="NULL::character varying" digits="0" id="144" name="cof_naturezacobranca" nullable="true" remarks="" size="1" type="varchar" typeCode="12"/>
+         <column autoUpdated="false" defaultValue="NULL::character varying" digits="0" id="145" name="cof_cativsn" nullable="true" remarks="" size="2" type="varchar" typeCode="12"/>
          <primaryKey column="m_product_id" sequenceNumberInPK="1"/>
          <index name="m_product_pkey" unique="true">
             <column ascending="true" name="m_product_id"/>
