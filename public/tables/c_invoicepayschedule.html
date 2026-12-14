@@ -157,6 +157,11 @@
                                                 <td class="constraint detail">cinvoicepayschedule_ctecobrdup</td>
                                                 <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
                                             </tr>
+                                            <tr>
+                                                <td title="cte_eventocte.c_invoicepayschedule_id references c_invoicepayschedule.c_invoicepayschedule_id via cinvoicepayschedule_cteeventocte"><a href='cte_eventocte.html'>cte_eventocte</a><span class='relatedKey'>.c_invoicepayschedule_id</span></td>
+                                                <td class="constraint detail">cinvoicepayschedule_cteeventocte</td>
+                                                <td class="constraint detail"><span title='Restrict delete:&#10;Parent cannot be deleted if children exist'>R</span></td>
+                                            </tr>
                                         </table>
                                     </td>
                                     <td>
@@ -873,20 +878,20 @@
                                 </thead>
                                 <tbody>
                                 <tr>
-                                    <td>c_invoicepayschedule_isactive_check</td>
-                                    <td>((isactive &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
-                                </tr>
-                                <tr>
                                     <td>c_invoicepayschedule_cof_isrescheduled_check</td>
                                     <td>((cof_isrescheduled &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
                                 <tr>
-                                    <td>c_invoicepayschedule_isvalid_check</td>
-                                    <td>((isvalid &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
+                                    <td>c_invoicepayschedule_isactive_check</td>
+                                    <td>((isactive &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
                                 <tr>
                                     <td>c_invoicepayschedule_ispaid_check</td>
                                     <td>((ispaid &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
+                                </tr>
+                                <tr>
+                                    <td>c_invoicepayschedule_isvalid_check</td>
+                                    <td>((isvalid &#61; ANY (ARRAY[&#39;Y&#39;::bpchar, &#39;N&#39;::bpchar])))</td>
                                 </tr>
                                 </tbody>
                             </table>

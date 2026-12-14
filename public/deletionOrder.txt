@@ -770,7 +770,6 @@ lbr_tax
 lbr_docfiscal_transp_vol
 k_categoryvalue
 gl_fund
-cte_eventocte
 cof_tratamentopedido
 cof_r_survey_answer
 cof_nve
@@ -949,6 +948,7 @@ mp_ot_request
 cof_c_taxdetermination_hdr
 cof_pp_recursos
 cof_pp_centrotrabalho
+cte_eventocte
 hr_process
 hr_period
 hr_employee
