@@ -15706,10 +15706,48 @@
 <polygon fill="black" stroke="black" points="8546.13,-6068.47 8554.67,-6066.44 8549.3,-6066.03 8552.47,-6063.59 8552.47,-6063.59 8552.47,-6063.59 8549.3,-6066.03 8550.28,-6060.74 8546.13,-6068.47 8546.13,-6068.47"/>
 <ellipse fill="none" stroke="black" cx="8543.59" cy="-6070.42" rx="3.2" ry="3.2"/>
 </g>
-<!-- cof_guarantors -->
+<!-- cof_huparametroexcecao -->
 <g id="node209" class="node">
+<title>cof_huparametroexcecao</title>
+<g id="a_node209"><a xlink:href="../../tables/cof_huparametroexcecao.html" xlink:title="cof_huparametroexcecao" target="_top">
+<polygon fill="#ffffff" stroke="transparent" points="5400,-34821.58 5400,-34879.58 5623,-34879.58 5623,-34821.58 5400,-34821.58"/>
+<polygon fill="#f5f5f5" stroke="transparent" points="5400.5,-34857.58 5400.5,-34879.58 5623.5,-34879.58 5623.5,-34857.58 5400.5,-34857.58"/>
+<polygon fill="none" stroke="black" points="5400.5,-34857.58 5400.5,-34879.58 5623.5,-34879.58 5623.5,-34857.58 5400.5,-34857.58"/>
+<text text-anchor="start" x="5405.5" y="-34866.78" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">cof_huparametroexcecao</text>
+<text text-anchor="start" x="5588.5" y="-34865.78" font-family="Helvetica,sans-Serif" font-size="11.00">[table]</text>
+<polygon fill="none" stroke="black" points="5400.5,-34839.58 5400.5,-34857.58 5623.5,-34857.58 5623.5,-34839.58 5400.5,-34839.58"/>
+<text text-anchor="start" x="5403.5" y="-34845.78" font-family="Helvetica,sans-Serif" font-size="11.00">...</text>
+<polygon fill="#ffffff" stroke="transparent" points="5400.5,-34821.58 5400.5,-34839.58 5623.5,-34839.58 5623.5,-34821.58 5400.5,-34821.58"/>
+<polygon fill="none" stroke="black" points="5400.5,-34821.58 5400.5,-34839.58 5623.5,-34839.58 5623.5,-34821.58 5400.5,-34821.58"/>
+<polygon fill="#ffffff" stroke="transparent" points="5401.5,-34822.58 5401.5,-34838.58 5481.5,-34838.58 5481.5,-34822.58 5401.5,-34822.58"/>
+<text text-anchor="start" x="5403.5" y="-34827.78" font-family="Helvetica,sans-Serif" font-size="11.00">&lt; 2</text>
+<polygon fill="#ffffff" stroke="transparent" points="5481.5,-34822.58 5481.5,-34838.58 5552.5,-34838.58 5552.5,-34822.58 5481.5,-34822.58"/>
+<text text-anchor="start" x="5513.5" y="-34827.78" font-family="Helvetica,sans-Serif" font-size="11.00"> &#160;</text>
+<polygon fill="#ffffff" stroke="transparent" points="5552.5,-34822.58 5552.5,-34838.58 5622.5,-34838.58 5622.5,-34822.58 5552.5,-34822.58"/>
+<text text-anchor="start" x="5613.5" y="-34827.78" font-family="Helvetica,sans-Serif" font-size="11.00"> &#160;</text>
+<polygon fill="black" stroke="black" points="5481.5,-34822.58 5481.5,-34838.58 5481.5,-34838.58 5481.5,-34822.58 5481.5,-34822.58"/>
+<polygon fill="black" stroke="black" points="5552.5,-34822.58 5552.5,-34838.58 5552.5,-34838.58 5552.5,-34822.58 5552.5,-34822.58"/>
+</a>
+</g>
+</g>
+<!-- cof_huparametroexcecao&#45;&gt;m_product_category -->
+<g id="edge2805" class="edge">
+<title>cof_huparametroexcecao:w&#45;&gt;m_product_category:e</title>
+<path fill="none" stroke="black" d="M5381.66,-34891.41C5381.09,-34892.12 5380.54,-34892.85 5380,-34893.58 5340.21,-34947.81 5361.02,-37248.81 5347,-37314.58 5281.84,-37620.28 5143.36,-37656.99 5069,-37960.58 5021.82,-38153.21 5068.96,-38210.02 5036,-38405.58 4971.33,-38789.24 4867.58,-38866.65 4811,-39251.58 4794.31,-39365.09 4821.64,-40177.48 4778,-40283.58 4732.79,-40393.53 4646.68,-40372.05 4596,-40479.58 4463.62,-40760.47 4403.64,-41784.28 4393.18,-41981.56"/>
+<polygon fill="black" stroke="black" points="5386.27,-34886.66 5394.42,-34883.43 5389.05,-34883.79 5391.84,-34880.92 5391.84,-34880.92 5391.84,-34880.92 5389.05,-34883.79 5389.26,-34878.41 5386.27,-34886.66 5386.27,-34886.66"/>
+<ellipse fill="none" stroke="black" cx="5384.04" cy="-34888.96" rx="3.2" ry="3.2"/>
+</g>
+<!-- cof_huparametroexcecao&#45;&gt;m_product -->
+<g id="edge2806" class="edge">
+<title>cof_huparametroexcecao:w&#45;&gt;m_product:e</title>
+<path fill="none" stroke="black" d="M5381.65,-34891.41C5381.09,-34892.12 5380.54,-34892.85 5380,-34893.58 5333.41,-34957.6 5351.66,-40515.54 5347,-40594.58 5318.93,-41071.1 5235.41,-41646.94 5214.03,-41789.48"/>
+<polygon fill="black" stroke="black" points="5386.24,-34886.64 5394.39,-34883.38 5389.02,-34883.76 5391.79,-34880.89 5391.79,-34880.89 5391.79,-34880.89 5389.02,-34883.76 5389.2,-34878.39 5386.24,-34886.64 5386.24,-34886.64"/>
+<ellipse fill="none" stroke="black" cx="5384.02" cy="-34888.95" rx="3.2" ry="3.2"/>
+</g>
+<!-- cof_guarantors -->
+<g id="node210" class="node">
 <title>cof_guarantors</title>
-<g id="a_node209"><a xlink:href="../../tables/cof_guarantors.html" xlink:title="cof_guarantors" target="_top">
+<g id="a_node210"><a xlink:href="../../tables/cof_guarantors.html" xlink:title="cof_guarantors" target="_top">
 <polygon fill="#ffffff" stroke="transparent" points="6895.5,-32180.58 6895.5,-32238.58 7044.5,-32238.58 7044.5,-32180.58 6895.5,-32180.58"/>
 <polygon fill="#f5f5f5" stroke="transparent" points="6896,-32216.58 6896,-32238.58 7045,-32238.58 7045,-32216.58 6896,-32216.58"/>
 <polygon fill="none" stroke="black" points="6896,-32216.58 6896,-32238.58 7045,-32238.58 7045,-32216.58 6896,-32216.58"/>
@@ -15760,44 +15798,6 @@
 <path fill="none" stroke="black" d="M6874.59,-32238.21C6869.37,-32241.59 6864.44,-32245.37 6860,-32249.58 6832.98,-32275.2 6854.13,-32301.09 6827,-32326.58 6818.91,-32334.19 6809.38,-32340.46 6799.28,-32345.64"/>
 <polygon fill="black" stroke="black" points="6880.3,-32234.96 6889.04,-32234.13 6883.78,-32232.98 6887.26,-32231.01 6887.26,-32231.01 6887.26,-32231.01 6883.78,-32232.98 6885.48,-32227.88 6880.3,-32234.96 6880.3,-32234.96"/>
 <ellipse fill="none" stroke="black" cx="6877.52" cy="-32236.54" rx="3.2" ry="3.2"/>
-</g>
-<!-- cof_huparametroexcecao -->
-<g id="node210" class="node">
-<title>cof_huparametroexcecao</title>
-<g id="a_node210"><a xlink:href="../../tables/cof_huparametroexcecao.html" xlink:title="cof_huparametroexcecao" target="_top">
-<polygon fill="#ffffff" stroke="transparent" points="5400,-34821.58 5400,-34879.58 5623,-34879.58 5623,-34821.58 5400,-34821.58"/>
-<polygon fill="#f5f5f5" stroke="transparent" points="5400.5,-34857.58 5400.5,-34879.58 5623.5,-34879.58 5623.5,-34857.58 5400.5,-34857.58"/>
-<polygon fill="none" stroke="black" points="5400.5,-34857.58 5400.5,-34879.58 5623.5,-34879.58 5623.5,-34857.58 5400.5,-34857.58"/>
-<text text-anchor="start" x="5405.5" y="-34866.78" font-family="Helvetica,sans-Serif" font-weight="bold" font-size="11.00">cof_huparametroexcecao</text>
-<text text-anchor="start" x="5588.5" y="-34865.78" font-family="Helvetica,sans-Serif" font-size="11.00">[table]</text>
-<polygon fill="none" stroke="black" points="5400.5,-34839.58 5400.5,-34857.58 5623.5,-34857.58 5623.5,-34839.58 5400.5,-34839.58"/>
-<text text-anchor="start" x="5403.5" y="-34845.78" font-family="Helvetica,sans-Serif" font-size="11.00">...</text>
-<polygon fill="#ffffff" stroke="transparent" points="5400.5,-34821.58 5400.5,-34839.58 5623.5,-34839.58 5623.5,-34821.58 5400.5,-34821.58"/>
-<polygon fill="none" stroke="black" points="5400.5,-34821.58 5400.5,-34839.58 5623.5,-34839.58 5623.5,-34821.58 5400.5,-34821.58"/>
-<polygon fill="#ffffff" stroke="transparent" points="5401.5,-34822.58 5401.5,-34838.58 5481.5,-34838.58 5481.5,-34822.58 5401.5,-34822.58"/>
-<text text-anchor="start" x="5403.5" y="-34827.78" font-family="Helvetica,sans-Serif" font-size="11.00">&lt; 2</text>
-<polygon fill="#ffffff" stroke="transparent" points="5481.5,-34822.58 5481.5,-34838.58 5552.5,-34838.58 5552.5,-34822.58 5481.5,-34822.58"/>
-<text text-anchor="start" x="5513.5" y="-34827.78" font-family="Helvetica,sans-Serif" font-size="11.00"> &#160;</text>
-<polygon fill="#ffffff" stroke="transparent" points="5552.5,-34822.58 5552.5,-34838.58 5622.5,-34838.58 5622.5,-34822.58 5552.5,-34822.58"/>
-<text text-anchor="start" x="5613.5" y="-34827.78" font-family="Helvetica,sans-Serif" font-size="11.00"> &#160;</text>
-<polygon fill="black" stroke="black" points="5481.5,-34822.58 5481.5,-34838.58 5481.5,-34838.58 5481.5,-34822.58 5481.5,-34822.58"/>
-<polygon fill="black" stroke="black" points="5552.5,-34822.58 5552.5,-34838.58 5552.5,-34838.58 5552.5,-34822.58 5552.5,-34822.58"/>
-</a>
-</g>
-</g>
-<!-- cof_huparametroexcecao&#45;&gt;m_product_category -->
-<g id="edge2805" class="edge">
-<title>cof_huparametroexcecao:w&#45;&gt;m_product_category:e</title>
-<path fill="none" stroke="black" d="M5381.66,-34891.41C5381.09,-34892.12 5380.54,-34892.85 5380,-34893.58 5340.21,-34947.81 5361.02,-37248.81 5347,-37314.58 5281.84,-37620.28 5143.36,-37656.99 5069,-37960.58 5021.82,-38153.21 5068.96,-38210.02 5036,-38405.58 4971.33,-38789.24 4867.58,-38866.65 4811,-39251.58 4794.31,-39365.09 4821.64,-40177.48 4778,-40283.58 4732.79,-40393.53 4646.68,-40372.05 4596,-40479.58 4463.62,-40760.47 4403.64,-41784.28 4393.18,-41981.56"/>
-<polygon fill="black" stroke="black" points="5386.27,-34886.66 5394.42,-34883.43 5389.05,-34883.79 5391.84,-34880.92 5391.84,-34880.92 5391.84,-34880.92 5389.05,-34883.79 5389.26,-34878.41 5386.27,-34886.66 5386.27,-34886.66"/>
-<ellipse fill="none" stroke="black" cx="5384.04" cy="-34888.96" rx="3.2" ry="3.2"/>
-</g>
-<!-- cof_huparametroexcecao&#45;&gt;m_product -->
-<g id="edge2806" class="edge">
-<title>cof_huparametroexcecao:w&#45;&gt;m_product:e</title>
-<path fill="none" stroke="black" d="M5381.65,-34891.41C5381.09,-34892.12 5380.54,-34892.85 5380,-34893.58 5333.41,-34957.6 5351.66,-40515.54 5347,-40594.58 5318.93,-41071.1 5235.41,-41646.94 5214.03,-41789.48"/>
-<polygon fill="black" stroke="black" points="5386.24,-34886.64 5394.39,-34883.38 5389.02,-34883.76 5391.79,-34880.89 5391.79,-34880.89 5391.79,-34880.89 5389.02,-34883.76 5389.2,-34878.39 5386.24,-34886.64 5386.24,-34886.64"/>
-<ellipse fill="none" stroke="black" cx="5384.02" cy="-34888.95" rx="3.2" ry="3.2"/>
 </g>
 <!-- ws_webservicemethod -->
 <g id="node211" class="node">
